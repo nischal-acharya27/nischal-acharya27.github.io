@@ -285,6 +285,16 @@
   <p>Runs an Instagram news page with no human in the loop. Every four hours it ranks the latest crypto stories, writes a four-slide carousel with an LLM, generates the artwork and publishes it. Three times a day it turns a story into a narrated Reel with synthesised voice, word-synced captions and music, and it logs each Reel’s voice and design variant for A/B analysis. Everything runs on scheduled GitHub Actions, on free tiers.</p>
   <p class="meta"><span class="stack">Python, Gemini, FLUX, text-to-speech, Whisper, ffmpeg, GitHub Actions, Instagram Graph API</span><span class="links"><a href="https://www.instagram.com/cryptoassetsdaily/" target="_blank" rel="noopener">See the page live</a></span></p>
 </li>
+<li class="pj" data-cats="ai astro">
+  <h3>Euclid DR1: an AI-native study of quenched galaxy centres</h3>
+  <p>An ongoing study I run with an AI agent (Claude) under my direction, with a written plan, explicit hypotheses and refutation criteria, versioned step reports and injection-recovery tests. It asks whether the central star-formation deficit of radio-AGN hosts survives matching on structure, using Euclid DR1 imaging and LoTSS-DR3 radio data for 114,971 galaxies at z &lt; 0.3. A companion project uses Zoobot with Galaxy Zoo Euclid labels: 51,619 VIS+NISP stamps built in ESA Datalabs, baseline run done, fine-tuning next. Code available on request.</p>
+  <p class="meta"><span class="stack">Python, CIGALE, PSF matching, Zoobot, ESA Datalabs, Claude</span></p>
+</li>
+<li class="pj" data-cats="ai astro">
+  <h3>PAH literature map: a self-checking literature review</h3>
+  <p>Maps a citation graph of about 25,000 papers from OpenAlex, curates a 98-paper corpus and extracts 74 claims with their verbatim quotes from the arXiv LaTeX sources, for a JWST MIRI/MRS study. Built with an AI agent; automatic checks re-locate every quote, test every link and verify every arXiv id, which caught 20 wrong ids the model had entered from memory.</p>
+  <p class="meta"><span class="stack">Python, OpenAlex, networkx, pandas, Claude</span><span class="links"><a href="https://nischal-acharya27.github.io/pah-map/" target="_blank" rel="noopener">Interactive map</a><a href="https://github.com/nischal-acharya27/pah-literature-map" target="_blank" rel="noopener">Code</a></span></p>
+</li>
 <li class="pj" data-cats="ml astro">
   <h3>AstroLineRatios: an ML emulator for slow simulations</h3>
   <p>Gradient-boosted models trained on Cloudy photoionisation grids that predict JWST emission-line ratios for any physical conditions without rerunning the simulations (validation R² 0.93).</p>
@@ -342,7 +352,7 @@
 
   <section class="sec" id="toolbox" aria-labelledby="h-tb">
     <h2 id="h-tb">Toolbox</h2>
-    <dl class="tools"><div><dt>AI and LLMs</dt><dd>LLM APIs (Gemini), retrieval-augmented generation, LangChain, ChromaDB, agents, structured outputs, text-to-speech, Whisper, LLM evaluation</dd></div><div><dt>Machine learning and statistics</dt><dd>scikit-learn, XGBoost, PyTorch, Keras, gradient boosting, random forests, Bayesian inference, MCMC, time series, A/B testing</dd></div><div><dt>Data engineering</dt><dd>Python, SQL, PostgreSQL, pandas, NumPy, ETL pipelines, REST and WebSocket APIs, Docker, Git, GitHub Actions, HPC and SLURM, R, Bash</dd></div><div><dt>Astronomy</dt><dd>JWST NIRSpec and MIRI integral-field spectroscopy, Cloudy, MAPPINGS, CIGALE, Astropy, photutils</dd></div><div><dt>Visualisation</dt><dd>Plotly, Streamlit, Matplotlib, Power BI, Tableau</dd></div><div><dt>Languages</dt><dd>Nepali (native), English (fluent), Spanish (fluent), German (A1)</dd></div></dl>
+    <dl class="tools"><div><dt>AI and LLMs</dt><dd>LLM APIs (Gemini), retrieval-augmented generation, LangChain, ChromaDB, agents, structured outputs, text-to-speech, Whisper, LLM evaluation</dd></div><div><dt>Agentic AI workflows</dt><dd>Claude as a research agent: written plans and handoff notes, MCP tool connections, custom skills, parallel sub-agents, automated verification of AI output</dd></div><div><dt>Machine learning and statistics</dt><dd>scikit-learn, XGBoost, PyTorch, Keras, gradient boosting, random forests, Bayesian inference, MCMC, time series, A/B testing</dd></div><div><dt>Data engineering</dt><dd>Python, SQL, PostgreSQL, pandas, NumPy, ETL pipelines, REST and WebSocket APIs, Docker, Git, GitHub Actions, HPC and SLURM, R, Bash</dd></div><div><dt>Astronomy</dt><dd>JWST NIRSpec and MIRI integral-field spectroscopy, Cloudy, MAPPINGS, CIGALE, Astropy, photutils</dd></div><div><dt>Visualisation</dt><dd>Plotly, Streamlit, Matplotlib, Power BI, Tableau</dd></div><div><dt>Languages</dt><dd>Nepali (native), English (fluent), Spanish (fluent), German (A1)</dd></div></dl>
   </section>
 
   <section class="sec" id="education" aria-labelledby="h-ed">
