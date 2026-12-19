@@ -1,1755 +1,434 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nischal Acharya, PhD · Astrophysicist, Data Scientist & AI Engineer</title>
-    <meta name="description"
-        content="Nischal Acharya, PhD · Astrophysicist, Data Scientist and AI Engineer in Madrid. 7+ years turning massive, high-dimensional data into reliable insight and reproducible models. Machine learning, LLMs, generative AI, large-scale data pipelines.">
-    <meta name="keywords"
-        content="data scientist, AI engineer, astrophysicist, machine learning, LLMs, generative AI, RAG, Python, data pipelines, Madrid">
-    <meta property="og:title" content="Nischal Acharya, PhD · Astrophysicist, Data Scientist & AI Engineer">
-    <meta property="og:description"
-        content="Astrophysicist (PhD) working in data science and AI engineering: 7+ years turning massive, noisy data into reliable insight, now with machine learning and LLMs.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://nischal-acharya27.github.io/">
-    <meta property="og:image" content="https://nischal-acharya27.github.io/ProfilePic.jpg">
-    <meta name="twitter:card" content="summary">
-    <link rel="canonical" href="https://nischal-acharya27.github.io/">
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0a0c'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='38' text-anchor='middle' fill='%2334d399'%3EN%3C/text%3E%3C/svg%3E">
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Nischal Acharya",
-        "honorificSuffix": "PhD",
-        "jobTitle": "Data Scientist & AI Engineer",
-        "description": "Astrophysicist (PhD) working in data science and AI engineering.",
-        "url": "https://nischal-acharya27.github.io/",
-        "image": "https://nischal-acharya27.github.io/ProfilePic.jpg",
-        "address": {"@type": "PostalAddress", "addressLocality": "Madrid", "addressCountry": "ES"},
-        "alumniOf": ["University of the Basque Country", "University of Turku"],
-        "knowsAbout": ["Machine Learning", "Large Language Models", "Generative AI", "Data Science", "Astrophysics", "Python"],
-        "sameAs": ["https://www.linkedin.com/in/nischal-acharya27/", "https://github.com/nischal-acharya27", "https://orcid.org/0000-0001-9738-3594"]
-    }
-    </script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
-        rel="stylesheet">
-    <style>
-        *,
-        *::before,
-        *::after {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        :root {
-            --bg: #0a0a0c;
-            --bg-2: #0f0f13;
-            --panel: rgba(255, 255, 255, 0.025);
-            --panel-2: rgba(255, 255, 255, 0.045);
-            --line: rgba(255, 255, 255, 0.09);
-            --line-soft: rgba(255, 255, 255, 0.055);
-            --ink: #f2f1ec;
-            --ink-2: #b6b4ad;
-            --ink-3: #76746c;
-            --emerald: #34d399;
-            --amber: #fbbf24;
-            --lilac: #b7a5ff;
-            --navy: #6f8fff;
-            --paper: #ece9e0;
-            --radius: 16px;
-            --ease: cubic-bezier(.16, 1, .3, 1);
-        }
-
-        html {
-            scroll-behavior: smooth;
-        }
-
-        body {
-            font-family: 'Inter', system-ui, sans-serif;
-            background: var(--bg);
-            color: var(--ink);
-            line-height: 1.6;
-            overflow-x: hidden;
-            -webkit-font-smoothing: antialiased;
-            text-rendering: optimizeLegibility;
-        }
-
-        .serif {
-            font-family: 'Fraunces', serif;
-            font-optical-sizing: auto;
-        }
-
-        .mono {
-            font-family: 'JetBrains Mono', monospace;
-        }
-
-        a {
-            color: inherit;
-        }
-
-        /* ---------- Background texture ---------- */
-        .bg-grid {
-            position: fixed;
-            inset: 0;
-            z-index: 0;
-            pointer-events: none;
-            background-image:
-                linear-gradient(var(--line-soft) 1px, transparent 1px),
-                linear-gradient(90deg, var(--line-soft) 1px, transparent 1px);
-            background-size: 64px 64px;
-            mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, #000 30%, transparent 75%);
-            opacity: .6;
-        }
-
-        .glow {
-            position: fixed;
-            z-index: 0;
-            pointer-events: none;
-            filter: blur(110px);
-            border-radius: 50%;
-            opacity: .35;
-        }
-
-        .glow.g1 {
-            width: 46vw;
-            height: 46vw;
-            top: -12%;
-            right: -8%;
-            background: radial-gradient(circle, var(--emerald), transparent 62%);
-            animation: float 24s var(--ease) infinite;
-        }
-
-        .glow.g2 {
-            width: 40vw;
-            height: 40vw;
-            bottom: -14%;
-            left: -8%;
-            background: radial-gradient(circle, var(--lilac), transparent 62%);
-            animation: float 30s var(--ease) infinite reverse;
-            opacity: .28;
-        }
-
-        @keyframes float {
-
-            0%,
-            100% {
-                transform: translate(0, 0) scale(1);
-            }
-
-            50% {
-                transform: translate(3vw, 4vh) scale(1.1);
-            }
-        }
-
-        /* Cursor glow */
-        #cursor {
-            position: fixed;
-            width: 380px;
-            height: 380px;
-            border-radius: 50%;
-            pointer-events: none;
-            z-index: 1;
-            background: radial-gradient(circle, rgba(52, 211, 153, .08), transparent 60%);
-            transform: translate(-50%, -50%);
-            transition: opacity .4s;
-            opacity: 0;
-        }
-
-        .wrap {
-            position: relative;
-            z-index: 3;
-        }
-
-        /* ---------- Nav ---------- */
-        nav {
-            position: fixed;
-            top: 0;
-            width: 100%;
-            z-index: 100;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 1.1rem clamp(1.2rem, 5vw, 4rem);
-            transition: background .5s, border-color .5s, padding .4s;
-            border-bottom: 1px solid transparent;
-        }
-
-        nav.scrolled {
-            background: rgba(10, 10, 12, .72);
-            backdrop-filter: blur(16px) saturate(150%);
-            border-bottom: 1px solid var(--line);
-            padding-top: .85rem;
-            padding-bottom: .85rem;
-        }
-
-        .brand {
-            white-space: nowrap;
-            display: flex;
-            align-items: center;
-            gap: .6rem;
-            font-weight: 600;
-            font-size: 1.02rem;
-            letter-spacing: -.01em;
-        }
-
-        .brand .mark {
-            width: 30px;
-            height: 30px;
-            border-radius: 9px;
-            background: linear-gradient(150deg, #1e3a8a, #3b5bd6);
-            display: grid;
-            place-items: center;
-            font-family: 'Fraunces', serif;
-            font-size: .95rem;
-            font-weight: 600;
-            color: #eef2ff;
-            box-shadow: 0 6px 20px -8px #3b5bd6;
-        }
-
-        nav ul {
-            display: flex;
-            gap: clamp(1rem, 2.6vw, 2.2rem);
-            list-style: none;
-            align-items: center;
-        }
-
-        nav .nlink {
-            text-decoration: none;
-            color: var(--ink-2);
-            font-size: .9rem;
-            font-weight: 500;
-            transition: color .25s;
-            position: relative;
-        }
-
-        nav .nlink::after {
-            content: '';
-            position: absolute;
-            left: 0;
-            bottom: -5px;
-            width: 0;
-            height: 1.5px;
-            background: var(--emerald);
-            transition: width .3s var(--ease);
-        }
-
-        nav .nlink:hover {
-            color: var(--ink);
-        }
-
-        nav .nlink:hover::after {
-            width: 100%;
-        }
-
-        .nav-cta {
-            padding: .5rem 1.1rem;
-            border: 1px solid var(--line);
-            border-radius: 999px;
-            color: var(--ink) !important;
-            text-decoration: none;
-            font-size: .88rem;
-            font-weight: 500;
-            white-space: nowrap;
-            transition: all .25s;
-        }
-
-        .nav-cta:hover {
-            background: var(--ink);
-            color: var(--bg) !important;
-            border-color: var(--ink);
-        }
-
-        @media (max-width: 720px) {
-            .nav-links {
-                display: none;
-            }
-        }
-
-        /* ---------- Layout shell ---------- */
-        .shell {
-            max-width: 1180px;
-            margin: 0 auto;
-            padding: 0 clamp(1.2rem, 5vw, 3rem);
-        }
-
-        section {
-            padding: clamp(4.5rem, 9vw, 8rem) 0;
-            position: relative;
-        }
-
-        .sec-head {
-            display: flex;
-            align-items: baseline;
-            gap: 1rem;
-            margin-bottom: 3rem;
-        }
-
-        .sec-no {
-            font-family: 'JetBrains Mono', monospace;
-            font-size: .8rem;
-            color: var(--emerald);
-            letter-spacing: .1em;
-        }
-
-        .sec-title {
-            font-family: 'Fraunces', serif;
-            font-weight: 400;
-            font-size: clamp(2rem, 4.5vw, 3.4rem);
-            line-height: 1.05;
-            letter-spacing: -.02em;
-        }
-
-        .sec-title em {
-            font-style: normal;
-            color: inherit;
-        }
-
-        .rule {
-            height: 1px;
-            background: var(--line);
-            flex: 1;
-            align-self: center;
-        }
-
-        /* ---------- Hero ---------- */
-        .hero {
-            min-height: 100vh;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            padding-top: 6rem;
-            padding-bottom: 4rem;
-        }
-
-        .hero .tagline {
-            display: inline-flex;
-            align-items: center;
-            gap: .6rem;
-            font-family: 'JetBrains Mono', monospace;
-            font-size: .8rem;
-            letter-spacing: .06em;
-            color: var(--ink-2);
-            margin-bottom: 2rem;
-            text-transform: uppercase;
-        }
-
-        .hero .tagline .live {
-            width: 8px;
-            height: 8px;
-            border-radius: 50%;
-            background: var(--emerald);
-            box-shadow: 0 0 0 0 var(--emerald);
-            animation: ping 2.2s infinite;
-        }
-
-        @keyframes ping {
-            0% {
-                box-shadow: 0 0 0 0 rgba(52, 211, 153, .55);
-            }
-
-            70% {
-                box-shadow: 0 0 0 9px rgba(52, 211, 153, 0);
-            }
-
-            100% {
-                box-shadow: 0 0 0 0 rgba(52, 211, 153, 0);
-            }
-        }
-
-        .hero h1 {
-            font-family: 'Fraunces', serif;
-            font-weight: 400;
-            font-size: clamp(1.9rem, 4.6vw, 3.6rem);
-            line-height: 1.05;
-            letter-spacing: -.02em;
-            margin-bottom: 1.8rem;
-        }
-
-        .hero h1 .it {
-            font-style: normal;
-            font-weight: 400;
-        }
-
-        .hero h1 .accent {
-            color: var(--navy);
-        }
-
-        .accent {
-            color: var(--navy);
-            font-style: normal;
-        }
-
-        .hero-body {
-            display: grid;
-            grid-template-columns: 1.5fr 1fr;
-            gap: 3rem;
-            align-items: end;
-        }
-
-        @media (max-width: 860px) {
-            .hero-body {
-                grid-template-columns: 1fr;
-                gap: 2.2rem;
-            }
-        }
-
-        .hero .lede {
-            font-size: clamp(1.02rem, 1.7vw, 1.22rem);
-            color: var(--ink-2);
-            max-width: 620px;
-        }
-
-        .hero .lede strong {
-            color: var(--ink);
-            font-weight: 600;
-        }
-
-        .hero-side {
-            display: flex;
-            flex-direction: column;
-            gap: 1.3rem;
-            align-items: flex-start;
-        }
-
-        .id-card {
-            display: flex;
-            align-items: center;
-            gap: 1rem;
-            padding: 1rem 1.2rem;
-            border: 1px solid var(--line);
-            border-radius: var(--radius);
-            background: var(--panel);
-            width: 100%;
-            backdrop-filter: blur(6px);
-        }
-
-        .id-card img {
-            width: 58px;
-            height: 58px;
-            border-radius: 12px;
-            object-fit: cover;
-            border: 1px solid var(--line);
-        }
-
-        .id-card .who {
-            font-weight: 600;
-            font-size: 1rem;
-        }
-
-        .id-card .what {
-            font-size: .82rem;
-            color: var(--ink-3);
-        }
-
-        .hero-cta {
-            display: flex;
-            gap: .8rem;
-            flex-wrap: wrap;
-        }
-
-        .btn {
-            padding: .9rem 1.6rem;
-            border-radius: 999px;
-            font-size: .95rem;
-            font-weight: 600;
-            text-decoration: none;
-            cursor: pointer;
-            display: inline-flex;
-            align-items: center;
-            gap: .5rem;
-            border: 1px solid transparent;
-            transition: transform .3s var(--ease), box-shadow .3s, background .3s, color .3s;
-            will-change: transform;
-        }
-
-        .btn-primary {
-            background: var(--paper);
-            color: #0a0a0c;
-            box-shadow: 0 14px 38px -16px rgba(236, 233, 224, .5);
-        }
-
-        .btn-primary:hover {
-            box-shadow: 0 20px 50px -16px rgba(52, 211, 153, .6);
-        }
-
-        .btn-ghost {
-            background: transparent;
-            color: var(--ink);
-            border-color: var(--line);
-        }
-
-        .btn-ghost:hover {
-            border-color: var(--emerald);
-            background: var(--panel-2);
-        }
-
-        /* ---------- Stats marquee ---------- */
-        .stats-row {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            border: 1px solid var(--line);
-            border-radius: var(--radius);
-            overflow: hidden;
-            margin-top: 3.4rem;
-            background: var(--panel);
-        }
-
-        .stat {
-            padding: 1.5rem 1.4rem;
-            border-right: 1px solid var(--line);
-        }
-
-        .stat:last-child {
-            border-right: none;
-        }
-
-        .stat .num {
-            font-family: 'Fraunces', serif;
-            font-weight: 400;
-            font-size: clamp(1.7rem, 3.2vw, 2.5rem);
-            letter-spacing: -.02em;
-            line-height: 1;
-        }
-
-        .stat .num .u {
-            color: var(--emerald);
-        }
-
-        .stat .lab {
-            font-size: .78rem;
-            color: var(--ink-3);
-            margin-top: .5rem;
-        }
-
-        .stat .lab-sub {
-            font-size: .68rem;
-            color: var(--ink-3);
-            opacity: .75;
-            margin-top: .15rem;
-        }
-
-        @media (max-width: 640px) {
-            .stats-row {
-                grid-template-columns: repeat(2, 1fr);
-            }
-
-            .stat:nth-child(2) {
-                border-right: none;
-            }
-
-            .stat:nth-child(1),
-            .stat:nth-child(2) {
-                border-bottom: 1px solid var(--line);
-            }
-        }
-
-        /* ---------- About ---------- */
-        .about-grid {
-            display: grid;
-            grid-template-columns: 1.25fr 1fr;
-            gap: clamp(2rem, 5vw, 4.5rem);
-        }
-
-        @media (max-width: 860px) {
-            .about-grid {
-                grid-template-columns: 1fr;
-            }
-        }
-
-        .about-text p {
-            color: var(--ink-2);
-            font-size: 1.08rem;
-            margin-bottom: 1.3rem;
-        }
-
-        .about-text p:last-child {
-            margin-bottom: 0;
-        }
-
-        .about-text strong {
-            color: var(--ink);
-            font-weight: 600;
-        }
-
-        .about-text .drop::first-letter {
-            font-family: 'Fraunces', serif;
-            font-size: 3.4em;
-            float: left;
-            line-height: .8;
-            padding: .05em .12em 0 0;
-            color: var(--emerald);
-            font-weight: 400;
-        }
-
-        .skills-stack {
-            display: flex;
-            flex-direction: column;
-            gap: 1.6rem;
-        }
-
-        .skill-group h4 {
-            font-family: 'JetBrains Mono', monospace;
-            font-size: .76rem;
-            text-transform: uppercase;
-            letter-spacing: .12em;
-            color: var(--amber);
-            margin-bottom: .8rem;
-        }
-
-        .chips {
-            display: flex;
-            flex-wrap: wrap;
-            gap: .5rem;
-        }
-
-        .chip {
-            font-size: .82rem;
-            padding: .4rem .85rem;
-            border-radius: 999px;
-            background: var(--panel-2);
-            border: 1px solid var(--line);
-            color: var(--ink);
-            transition: border-color .25s, transform .25s var(--ease), color .25s;
-            cursor: default;
-        }
-
-        .chip:hover {
-            border-color: var(--emerald);
-            color: var(--emerald);
-            transform: translateY(-3px);
-        }
-
-        .chip.ghost {
-            background: transparent;
-            border-style: dashed;
-            color: var(--ink-2);
-        }
-
-        .grp-note {
-            text-transform: none;
-            letter-spacing: 0;
-            color: var(--ink-3);
-            font-weight: 400;
-        }
-
-        /* ---------- Experience ---------- */
-        .xp-list {
-            border-top: 1px solid var(--line);
-        }
-
-        .xp {
-            display: grid;
-            grid-template-columns: 180px 1fr;
-            gap: 2rem;
-            padding: 2.2rem 0;
-            border-bottom: 1px solid var(--line);
-            position: relative;
-            transition: background .3s;
-        }
-
-        .xp:hover {
-            background: linear-gradient(90deg, var(--panel), transparent);
-        }
-
-        @media (max-width: 760px) {
-            .xp {
-                grid-template-columns: 1fr;
-                gap: .8rem;
-            }
-        }
-
-        .xp .when {
-            font-family: 'JetBrains Mono', monospace;
-            font-size: .82rem;
-            color: var(--ink-3);
-            padding-top: .35rem;
-        }
-
-        .xp.now .when {
-            color: var(--emerald);
-        }
-
-        .xp .role {
-            font-family: 'Fraunces', serif;
-            font-size: 1.4rem;
-            font-weight: 400;
-            letter-spacing: -.01em;
-        }
-
-        .xp .org {
-            color: var(--ink-2);
-            font-size: .95rem;
-            margin-bottom: .9rem;
-        }
-
-        .xp .org .badge-now {
-            display: inline-block;
-            margin-left: .5rem;
-            font-family: 'JetBrains Mono', monospace;
-            font-size: .66rem;
-            padding: .15rem .5rem;
-            border-radius: 999px;
-            background: rgba(52, 211, 153, .12);
-            border: 1px solid rgba(52, 211, 153, .35);
-            color: var(--emerald);
-            text-transform: uppercase;
-            letter-spacing: .08em;
-            vertical-align: middle;
-        }
-
-        .xp ul {
-            list-style: none;
-        }
-
-        .xp li {
-            color: var(--ink-2);
-            font-size: .97rem;
-            padding-left: 1.3rem;
-            position: relative;
-            margin-bottom: .55rem;
-        }
-
-        .xp li::before {
-            content: '';
-            position: absolute;
-            left: 0;
-            top: .65em;
-            width: 6px;
-            height: 6px;
-            border-radius: 2px;
-            background: var(--emerald);
-        }
-
-        /* ---------- Projects ---------- */
-        .proj-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 1.2rem;
-        }
-
-        .proj {
-            border: 1px solid var(--line);
-            border-radius: var(--radius);
-            background: var(--panel);
-            padding: 1.8rem;
-            position: relative;
-            overflow: hidden;
-            transition: transform .4s var(--ease), border-color .4s, background .4s;
-            display: flex;
-            flex-direction: column;
-        }
-
-        .proj:hover {
-            transform: translateY(-6px);
-            border-color: var(--line);
-            background: var(--panel-2);
-        }
-
-        .proj .spotlight {
-            position: absolute;
-            inset: 0;
-            opacity: 0;
-            transition: opacity .4s;
-            background: radial-gradient(400px circle at var(--mx, 50%) var(--my, 50%), rgba(52, 211, 153, .1), transparent 45%);
-            pointer-events: none;
-        }
-
-        .proj:hover .spotlight {
-            opacity: 1;
-        }
-
-        .proj .pj-top {
-            display: flex;
-            justify-content: space-between;
-            align-items: flex-start;
-            margin-bottom: 1.1rem;
-        }
-
-        .proj .pj-icon {
-            font-size: 1.5rem;
-            width: 46px;
-            height: 46px;
-            border-radius: 12px;
-            display: grid;
-            place-items: center;
-            background: var(--panel-2);
-            border: 1px solid var(--line);
-            overflow: hidden;
-        }
-
-        .proj .pj-icon.img-icon {
-            background: transparent;
-            border: none;
-            padding: 0;
-        }
-
-        .proj .pj-icon img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
-
-        .proj h3 {
-            font-family: 'Fraunces', serif;
-            font-weight: 500;
-            font-size: 1.22rem;
-            margin-bottom: .6rem;
-            letter-spacing: -.01em;
-        }
-
-        .proj p {
-            color: var(--ink-2);
-            font-size: .94rem;
-            margin-bottom: 1.2rem;
-            flex: 1;
-        }
-
-        .proj .tags {
-            display: flex;
-            flex-wrap: wrap;
-            gap: .4rem;
-            margin-bottom: 1rem;
-        }
-
-        .proj .tag {
-            font-family: 'JetBrains Mono', monospace;
-            font-size: .72rem;
-            padding: .22rem .55rem;
-            border-radius: 6px;
-            background: var(--panel-2);
-            color: var(--ink-2);
-        }
-
-        .proj .pj-link {
-            text-decoration: none;
-            color: var(--emerald);
-            font-weight: 600;
-            font-size: .88rem;
-            display: inline-flex;
-            align-items: center;
-            gap: .35rem;
-            transition: gap .25s var(--ease);
-        }
-
-        .proj .pj-link:hover {
-            gap: .7rem;
-        }
-
-        /* ---------- Publications ---------- */
-        .pub-list {
-            display: flex;
-            flex-direction: column;
-            gap: 0;
-            border-top: 1px solid var(--line);
-        }
-
-        .pub {
-            display: flex;
-            gap: 1.4rem;
-            align-items: baseline;
-            padding: 1.5rem 0;
-            border-bottom: 1px solid var(--line);
-            text-decoration: none;
-            transition: padding-left .35s var(--ease);
-        }
-
-        .pub:hover {
-            padding-left: .8rem;
-        }
-
-        .pub .venue {
-            font-family: 'JetBrains Mono', monospace;
-            font-size: .78rem;
-            color: var(--amber);
-            white-space: nowrap;
-            min-width: 86px;
-        }
-
-        .pub .ptitle {
-            color: var(--ink);
-            font-size: 1.02rem;
-            font-weight: 500;
-        }
-
-        .pub .pmeta {
-            color: var(--ink-3);
-            font-size: .85rem;
-            margin-top: .2rem;
-        }
-
-        .pub .arrow {
-            margin-left: auto;
-            color: var(--ink-3);
-            transition: color .3s, transform .3s var(--ease);
-        }
-
-        .pub:hover .arrow {
-            color: var(--emerald);
-            transform: translate(4px, -4px);
-        }
-
-        /* ---------- Education ---------- */
-        .edu-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-            gap: 1.2rem;
-        }
-
-        .edu {
-            border: 1px solid var(--line);
-            border-radius: var(--radius);
-            padding: 1.6rem;
-            background: var(--panel);
-            transition: border-color .3s, transform .3s var(--ease);
-        }
-
-        .edu:hover {
-            border-color: var(--lilac);
-            transform: translateY(-4px);
-        }
-
-        .edu .deg {
-            font-family: 'Fraunces', serif;
-            font-size: 1.2rem;
-            margin-bottom: .35rem;
-        }
-
-        .edu .place {
-            color: var(--ink-2);
-            font-size: .92rem;
-            margin-bottom: .8rem;
-        }
-
-        .edu .yr {
-            font-family: 'JetBrains Mono', monospace;
-            font-size: .76rem;
-            color: var(--emerald);
-        }
-
-        .edu .note {
-            color: var(--ink-3);
-            font-size: .88rem;
-            margin-top: .8rem;
-        }
-
-        /* ---------- Contact ---------- */
-        /* ---------- Other services (understated) ---------- */
-        .services {
-            border-top: 1px solid var(--line-soft);
-            padding-top: 2.6rem;
-            margin-top: 1rem;
-        }
-
-        .services .svc-label {
-            font-family: 'JetBrains Mono', monospace;
-            font-size: .72rem;
-            letter-spacing: .14em;
-            text-transform: uppercase;
-            color: var(--ink-3);
-            margin-bottom: 1.4rem;
-        }
-
-        .svc-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 1.6rem;
-        }
-
-        @media (max-width: 720px) {
-            .svc-grid {
-                grid-template-columns: 1fr;
-            }
-        }
-
-        .svc {
-            font-size: .92rem;
-            color: var(--ink-3);
-            line-height: 1.6;
-        }
-
-        .svc h5 {
-            font-family: 'Fraunces', serif;
-            font-weight: 400;
-            font-size: 1.05rem;
-            color: var(--ink-2);
-            margin-bottom: .35rem;
-        }
-
-        .svc a {
-            color: var(--ink-2);
-            text-decoration: underline;
-            text-underline-offset: 3px;
-            text-decoration-color: var(--line);
-        }
-
-        .svc a:hover {
-            color: var(--navy);
-        }
-
-        .contact-card {
-            border: 1px solid var(--line);
-            border-radius: 28px;
-            padding: clamp(2.4rem, 6vw, 5rem);
-            text-align: center;
-            position: relative;
-            overflow: hidden;
-            background: linear-gradient(160deg, var(--panel-2), var(--panel));
-        }
-
-        .contact-card::before {
-            content: '';
-            position: absolute;
-            top: -60%;
-            left: 50%;
-            transform: translateX(-50%);
-            width: 70%;
-            height: 200%;
-            background: radial-gradient(circle, rgba(52, 211, 153, .14), transparent 60%);
-            pointer-events: none;
-        }
-
-        .contact-card h2 {
-            font-family: 'Fraunces', serif;
-            font-weight: 350;
-            font-size: clamp(2rem, 5vw, 3.4rem);
-            letter-spacing: -.025em;
-            margin-bottom: 1rem;
-            position: relative;
-            line-height: 1.05;
-        }
-
-        .contact-card h2 em {
-            font-style: normal;
-            color: var(--navy);
-        }
-
-        .contact-card p {
-            color: var(--ink-2);
-            max-width: 520px;
-            margin: 0 auto 2.2rem;
-            position: relative;
-        }
-
-        .socials {
-            display: flex;
-            gap: .7rem;
-            justify-content: center;
-            flex-wrap: wrap;
-            position: relative;
-        }
-
-        .social {
-            padding: .7rem 1.25rem;
-            border: 1px solid var(--line);
-            border-radius: 999px;
-            text-decoration: none;
-            color: var(--ink);
-            font-weight: 500;
-            font-size: .9rem;
-            transition: all .28s var(--ease);
-            background: rgba(0, 0, 0, .2);
-        }
-
-        .social:hover {
-            border-color: var(--emerald);
-            color: var(--emerald);
-            transform: translateY(-3px);
-        }
-
-        footer {
-            text-align: center;
-            padding: 2.6rem 1rem 3rem;
-            color: var(--ink-3);
-            font-size: .85rem;
-            border-top: 1px solid var(--line);
-        }
-
-        footer .fnote {
-            margin-top: .4rem;
-            font-size: .78rem;
-        }
-
-        /* ---------- Reveal ---------- */
-        .reveal {
-            opacity: 0;
-            transform: translateY(34px);
-            transition: opacity .8s var(--ease), transform .8s var(--ease);
-        }
-
-        .reveal.in {
-            opacity: 1;
-            transform: none;
-        }
-
-        .stagger>* {
-            opacity: 0;
-            transform: translateY(26px);
-            transition: opacity .7s var(--ease), transform .7s var(--ease);
-        }
-
-        .stagger.in>* {
-            opacity: 1;
-            transform: none;
-        }
-
-        .stagger.in>*:nth-child(1) {
-            transition-delay: .04s;
-        }
-
-        .stagger.in>*:nth-child(2) {
-            transition-delay: .1s;
-        }
-
-        .stagger.in>*:nth-child(3) {
-            transition-delay: .16s;
-        }
-
-        .stagger.in>*:nth-child(4) {
-            transition-delay: .22s;
-        }
-
-        .stagger.in>*:nth-child(5) {
-            transition-delay: .28s;
-        }
-
-        @media (prefers-reduced-motion: reduce) {
-
-            .reveal,
-            .stagger>* {
-                opacity: 1 !important;
-                transform: none !important;
-            }
-
-            .glow,
-            .hero .tagline .live {
-                animation: none;
-            }
-        }
-
-        ::selection {
-            background: var(--emerald);
-            color: #0a0a0c;
-        }
-
-        ::-webkit-scrollbar {
-            width: 9px;
-        }
-
-        ::-webkit-scrollbar-track {
-            background: var(--bg);
-        }
-
-        ::-webkit-scrollbar-thumb {
-            background: #23231d;
-            border-radius: 10px;
-        }
-
-        ::-webkit-scrollbar-thumb:hover {
-            background: var(--emerald);
-        }
-        /* ---------- Featured project ---------- */
-        @media (min-width: 720px) {
-            .proj.feature {
-                grid-column: span 2;
-            }
-        }
-
-        .proj.feature {
-            border-color: rgba(52, 211, 153, .35);
-        }
-
-        .proj .pj-badge {
-            display: inline-flex;
-            align-items: center;
-            gap: .45rem;
-            font-family: 'JetBrains Mono', monospace;
-            font-size: .72rem;
-            color: var(--emerald);
-            border: 1px solid rgba(52, 211, 153, .35);
-            border-radius: 999px;
-            padding: .25rem .65rem;
-        }
-
-        .proj .pj-badge .live {
-            width: 7px;
-            height: 7px;
-            border-radius: 50%;
-            background: var(--emerald);
-            box-shadow: 0 0 0 4px rgba(52, 211, 153, .18);
-        }
-
-        .proj .pj-links {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 1.2rem;
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nischal Acharya, PhD | Data Scientist, Astrophysics and Applied AI</title>
+<meta name="description" content="Nischal Acharya, PhD: data scientist and astrophysicist in Madrid. Statistical models and pipelines for very large, noisy data, from 30-million-source sky surveys and JWST spectroscopy to LLM systems.">
+<link rel="canonical" href="https://nischal-acharya27.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nischal-acharya27.github.io/">
+<meta property="og:title" content="Nischal Acharya, PhD | Data Scientist, Astrophysics and Applied AI">
+<meta property="og:description" content="Statistical models and pipelines for very large, noisy data: 30-million-source sky surveys, JWST spectroscopy and LLM systems.">
+<meta property="og:image" content="https://nischal-acharya27.github.io/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 1.5 28.6 8.75v14.5L16 30.5 3.4 23.25V8.75z' fill='%23C8962E'/%3E%3Ctext x='16' y='21.5' font-family='Georgia,serif' font-size='15' text-anchor='middle' fill='%23161A23'%3EN%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/stix-two-text@5/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/stix-two-text@5/wght-italic.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans@5/500.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans@5/600.css">
+<script>
+  (function () {
+    var t = null;
+    try { t = localStorage.getItem('theme'); } catch (e) {}
+    if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.dataset.theme = t;
+  })();
+</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Nischal Acharya", "honorificSuffix": "PhD", "url": "https://nischal-acharya27.github.io/", "image": "https://nischal-acharya27.github.io/ProfilePic.jpg", "jobTitle": "Postdoctoral Researcher", "worksFor": {"@type": "Organization", "name": "Centro de Astrobiología (CSIC-INTA)"}, "alumniOf": ["University of the Basque Country", "University of Turku", "St. Xavier's College, Kathmandu"], "address": {"@type": "PostalAddress", "addressLocality": "Madrid", "addressCountry": "ES"}, "sameAs": ["https://www.linkedin.com/in/nischal-acharya27/", "https://github.com/nischal-acharya27", "https://orcid.org/0000-0001-9738-3594"]}</script>
+<style>
+  :root {
+    --paper: #ffffff; --ink: #161a23; --ink-2: #4a5160; --rule: #dadde3; --mist: #f3f4f6;
+    --gold: #c8962e; --gold-ink: #8a6311; --data: #9aa1ad;
+    --serif: 'STIX Two Text Variable', 'STIX Two Text', 'Times New Roman', serif;
+    --sans: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+    --measure: 64ch;
+  }
+  [data-theme="dark"] {
+    --paper: #12151b; --ink: #e8e9ec; --ink-2: #a7adb8; --rule: #2b303a; --mist: #191d25;
+    --gold: #e3b04f; --gold-ink: #e8bd68; --data: #5c6472;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-padding-top: 5rem; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 400 1.125rem/1.62 var(--serif);
+         font-kerning: normal; font-variant-numeric: oldstyle-nums proportional-nums; }
+  h1, h2, h3, p, ul, ol, dl, dd, figure { margin: 0; }
+  ul, ol { padding: 0; list-style: none; }
+  a { color: inherit; text-decoration: underline; text-decoration-color: var(--gold); text-decoration-thickness: 1.5px; text-underline-offset: .18em; }
+  a:hover { text-decoration-thickness: 3px; }
+  :focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; border-radius: 2px; }
+  .skip { position: absolute; left: -999px; top: .5rem; background: var(--ink); color: var(--paper); padding: .5rem .8rem; font: 500 .9rem var(--sans); z-index: 20; }
+  .skip:focus { left: .5rem; }
+  .sans { font-family: var(--sans); }
+
+  /* nav */
+  .top { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--paper) 92%, transparent);
+          backdrop-filter: blur(8px); border-bottom: 1px solid var(--rule); }
+  .top-in { max-width: 1160px; margin: 0 auto; padding: .7rem clamp(1.1rem, 4vw, 2.5rem); display: flex; align-items: center; gap: 1.6rem; font: 500 .95rem/1 var(--sans); }
+  .top .me { text-decoration: none; font: 600 1.05rem/1 var(--serif); letter-spacing: .005em; margin-right: auto; }
+  .top nav { display: flex; gap: 1.4rem; }
+  .top nav a { text-decoration: none; color: var(--ink-2); }
+  .top nav a:hover { color: var(--ink); }
+  .theme { font: 500 .85rem/1 var(--sans); color: var(--ink-2); background: none; border: 1px solid var(--rule); border-radius: 999px; padding: .45rem .8rem; cursor: pointer; }
+  .theme:hover { color: var(--ink); border-color: var(--ink-2); }
+  @media (max-width: 680px) { .top nav a:not(.keep) { display: none; } }
+
+  /* page grid */
+  .wrap { max-width: 1160px; margin: 0 auto; padding: 0 clamp(1.1rem, 4vw, 2.5rem); }
+  .sec { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 9fr); gap: 0 2.5rem; padding: 3.6rem 0; border-top: 1px solid var(--rule); }
+  .sec > h2 { font: 500 1.6rem/1.2 var(--serif); letter-spacing: -.005em; position: sticky; top: 5rem; align-self: start; }
+  .sec > h2 small { display: block; margin-top: .5rem; font: 400 .9rem/1.45 var(--sans); color: var(--ink-2); letter-spacing: 0; }
+  @media (max-width: 860px) {
+    .sec { grid-template-columns: 1fr; padding: 2.6rem 0; }
+    .sec > h2 { position: static; margin-bottom: 1.4rem; }
+  }
+
+  /* hero */
+  .hero { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1.6rem 3.5rem; padding: clamp(2.6rem, 7vw, 5rem) 0 2.2rem; align-items: end; }
+  .hero h1 { font: 400 clamp(2.8rem, 7.4vw, 5.6rem)/.95 var(--serif); letter-spacing: -.025em; }
+  .hero .role { margin-top: .9rem; font: italic 400 clamp(1.25rem, 2.4vw, 1.7rem)/1.3 var(--serif); color: var(--ink-2); }
+  .hero .lede { margin-top: 1.6rem; max-width: 40em; font-size: clamp(1.12rem, 1.6vw, 1.28rem); line-height: 1.55; }
+  .hero .now { margin-top: 1.1rem; max-width: 46em; font: 400 1rem/1.55 var(--sans); color: var(--ink-2); padding-left: .9rem; border-left: 3px solid var(--gold); }
+  .hero .now strong { color: var(--ink); font-weight: 600; }
+  .portrait { width: clamp(160px, 20vw, 250px); }
+  .portrait img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 20%; border-radius: 3px; filter: saturate(.92); }
+  .actions { margin-top: 1.8rem; display: flex; flex-wrap: wrap; align-items: center; gap: .7rem 1.3rem; font: 500 .98rem/1 var(--sans); }
+  .btn { display: inline-block; text-decoration: none; padding: .8rem 1.15rem; border-radius: 3px; border: 1px solid var(--ink); }
+  .btn.primary { background: var(--ink); color: var(--paper); }
+  .btn.primary:hover { background: var(--gold-ink); border-color: var(--gold-ink); }
+  .btn:not(.primary):hover { background: var(--mist); }
+  .actions .plain { color: var(--ink-2); }
+  @media (max-width: 680px) {
+    .hero { grid-template-columns: 1fr; }
+    .portrait { width: 112px; order: -1; }
+    .portrait img { aspect-ratio: 1; border-radius: 50%; }
+  }
+
+  /* figure */
+  .fig { margin: 1.4rem 0 3.4rem; }
+  .spec { display: block; width: 100%; height: auto; overflow: visible; touch-action: pan-x pan-y; }
+  .spec .axis line { stroke: var(--ink-2); stroke-width: 1; }
+  .spec .axis text { font: 400 13px var(--sans); fill: var(--ink-2); }
+  .spec .axlab { font-size: 12.5px !important; }
+  .spec .data { fill: none; stroke: var(--data); stroke-width: 1; }
+  .spec .model { fill: none; stroke: var(--gold); stroke-width: 2.2; stroke-linejoin: round; }
+  .spec .ln line { stroke: var(--ink-2); stroke-width: .8; }
+  .spec .ln text { font: 500 12.5px var(--sans); fill: var(--ink); }
+  .spec .ln.on text { fill: var(--gold-ink); }
+  .spec .ln.on line { stroke: var(--gold-ink); stroke-width: 1.6; }
+  .spec .probe { opacity: 0; transition: opacity .15s; }
+  .spec .probe.on { opacity: 1; }
+  .spec .probe-line { stroke: var(--gold-ink); stroke-width: 1; stroke-dasharray: 3 3; }
+  .js .spec .model { stroke-dasharray: 1; stroke-dashoffset: 1; animation: trace 2.4s cubic-bezier(.3,.1,.2,1) .25s forwards; }
+  @keyframes trace { to { stroke-dashoffset: 0; } }
+  .fig figcaption { margin-top: .9rem; display: flex; flex-wrap: wrap; justify-content: space-between; gap: .4rem 2rem; font: 400 .9rem/1.5 var(--sans); color: var(--ink-2); }
+  .fig figcaption b { font-weight: 600; color: var(--ink); }
+  .readout { font-variant-numeric: tabular-nums; color: var(--gold-ink); min-height: 1.5em; }
+  @media (max-width: 680px) {
+    .scroller { overflow-x: auto; margin: 0 calc(-1 * clamp(1.1rem, 4vw, 2.5rem)); padding: 0 clamp(1.1rem, 4vw, 2.5rem); scrollbar-width: thin; }
+    .spec { min-width: 760px; }
+  }
+
+  /* experience */
+  .xp { display: grid; grid-template-columns: 8.5rem minmax(0, 1fr); gap: 0 1.6rem; padding: 0 0 1.8rem; }
+  .xp + .xp { padding-top: 1.8rem; border-top: 1px solid var(--rule); }
+  .when { font: 500 .92rem/1.45 var(--sans); color: var(--ink-2); font-variant-numeric: tabular-nums lining-nums; padding-top: .25rem; }
+  .when span { display: block; }
+  .is-now .when span:first-child { color: var(--gold-ink); font-weight: 600; }
+  .xp h3 { font: 600 1.2rem/1.3 var(--serif); }
+  .org { color: var(--ink-2); font-style: italic; margin-top: .1rem; }
+  .xp ul { margin-top: .7rem; max-width: var(--measure); }
+  .xp li li, .xp ul li { position: relative; padding-left: 1.1rem; margin-top: .4rem; }
+  .xp ul li::before { content: ''; position: absolute; left: 0; top: .72em; width: .45rem; height: 1px; background: var(--ink-2); }
+  @media (max-width: 560px) { .xp { grid-template-columns: 1fr; } .when { display: flex; gap: .4rem; padding: 0 0 .3rem; } }
+
+  /* projects */
+  .filters { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1.6rem; }
+  .chip { font: 500 .88rem/1 var(--sans); color: var(--ink-2); background: none; border: 1px solid var(--rule); border-radius: 999px; padding: .55rem .9rem; cursor: pointer; }
+  .chip:hover { color: var(--ink); border-color: var(--ink-2); }
+  .chip[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+  .count { font: 400 .88rem var(--sans); color: var(--ink-2); margin: -.6rem 0 1.2rem; }
+  .pj { padding: 1.3rem 0; border-top: 1px solid var(--rule); max-width: 46rem; }
+  .pj:first-child { border-top: 0; padding-top: 0; }
+  .pj[hidden] { display: none; }
+  .pj h3 { font: 600 1.2rem/1.3 var(--serif); }
+  .pj p { margin-top: .45rem; }
+  .pj.is-feature { max-width: none; background: var(--mist); padding: 1.6rem 1.7rem; border: 0; border-radius: 4px; margin-bottom: .6rem; }
+  .pj.is-feature h3 { font-size: 1.55rem; font-weight: 500; }
+  .pj.is-feature + .pj { border-top: 0; }
+  .pj .meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .3rem 1.4rem; font: 400 .9rem/1.5 var(--sans); color: var(--ink-2); margin-top: .7rem; }
+  .pj .stack { flex: 1 1 22rem; }
+  .pj .links { display: flex; gap: 1.1rem; font-weight: 500; color: var(--ink); }
+
+  /* papers */
+  .papers h3 { font: 500 1rem/1.3 var(--sans); color: var(--ink-2); margin: 0 0 .8rem; }
+  .papers ol + h3 { margin-top: 2.2rem; }
+  .papers li { padding: .9rem 0; border-top: 1px solid var(--rule); max-width: 50rem; }
+  .papers li:first-child { border-top: 0; padding-top: 0; }
+  .ptitle { font-size: 1.12rem; line-height: 1.4; }
+  .ptitle a { text-decoration-color: color-mix(in srgb, var(--gold) 60%, transparent); }
+  .pmeta { margin-top: .3rem; font: 400 .9rem/1.5 var(--sans); color: var(--ink-2); }
+  .status { display: inline-block; margin-left: .25rem; padding: .05rem .5rem; border-radius: 999px; border: 1px solid var(--gold); color: var(--gold-ink); font-weight: 500; font-size: .82rem; }
+  .papers .all { margin-top: 1.6rem; font: 500 .95rem var(--sans); }
+
+  /* toolbox + education */
+  .tools { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.4rem 2.4rem; }
+  .tools dt { font: 600 .95rem/1.3 var(--sans); }
+  .tools dd { margin-top: .3rem; color: var(--ink-2); line-height: 1.55; }
+  @media (max-width: 680px) { .tools { grid-template-columns: 1fr; } }
+  .edu li { display: grid; grid-template-columns: 8.5rem minmax(0, 1fr); gap: 0 1.6rem; padding: 1rem 0; border-top: 1px solid var(--rule); }
+  .edu li:first-child { border-top: 0; padding-top: 0; }
+  .edu .yr { font: 500 .92rem/1.6 var(--sans); color: var(--ink-2); font-variant-numeric: tabular-nums lining-nums; }
+  .edu h3 { font: 600 1.12rem/1.35 var(--serif); }
+  .edu p { color: var(--ink-2); max-width: var(--measure); }
+  .edu .place { font-style: italic; }
+  .edu .courses p { margin-top: .45rem; }
+  .edu .courses .k { font: 600 .9rem var(--sans); color: var(--ink); }
+  @media (max-width: 560px) { .edu li { grid-template-columns: 1fr; } }
+
+  /* contact */
+  .contact p { max-width: 40em; }
+  .mail { margin-top: 1rem; display: flex; flex-wrap: wrap; align-items: baseline; gap: .6rem 1rem; }
+  .mail a { font: 400 clamp(1.35rem, 3.2vw, 2.3rem)/1.2 var(--serif); overflow-wrap: anywhere; }
+  .copy { font: 500 .85rem/1 var(--sans); color: var(--ink-2); background: none; border: 1px solid var(--rule); border-radius: 999px; padding: .5rem .85rem; cursor: pointer; }
+  .copy:hover { color: var(--ink); border-color: var(--ink-2); }
+  .contact .actions { margin-top: 1.6rem; }
+  footer { border-top: 1px solid var(--rule); padding: 1.6rem 0 2.4rem; font: 400 .88rem var(--sans); color: var(--ink-2); display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem; }
+
+  @media (prefers-reduced-motion: reduce) {
+    .js .spec .model { animation: none; stroke-dashoffset: 0; }
+    .spec .probe { transition: none; }
+  }
+  @media print { .top, .filters, .theme, .copy, .fig { display: none; } .sec > h2 { position: static; } }
+</style>
 </head>
-
 <body>
-    <div class="bg-grid"></div>
-    <div class="glow g1"></div>
-    <div class="glow g2"></div>
-    <div id="cursor"></div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="top-in">
+    <a class="me" href="#top">Nischal Acharya</a>
+    <nav aria-label="Sections">
+      <a href="#experience">Experience</a><a href="#work">Projects</a><a href="#papers">Papers</a><a class="keep" href="#contact">Contact</a>
+    </nav>
+    <button class="theme" type="button" aria-pressed="false" hidden>Dark</button>
+  </div>
+</header>
 
-    <div class="wrap">
-        <nav id="nav">
-            <div class="brand"><span class="mark serif">N</span> Nischal Acharya</div>
-            <ul>
-                <li class="nav-links"><a class="nlink" href="#about">About</a></li>
-                <li class="nav-links"><a class="nlink" href="#experience">Experience</a></li>
-                <li class="nav-links"><a class="nlink" href="#work">Work</a></li>
-                <li class="nav-links"><a class="nlink" href="#research">Research</a></li>
-                <li><a class="nav-cta" href="#contact">Get in touch</a></li>
-            </ul>
-        </nav>
-
-        <!-- HERO -->
-        <header class="hero shell">
-            <span class="tagline"><span class="live"></span> Astrophysicist · Data Scientist · AI Engineer · Madrid</span>
-            <h1>I turn <span class="it accent">data</span><br>into models, answers<br><span class="it">&amp;
-                    decisions.</span></h1>
-            <div class="hero-body">
-                <p class="lede">PhD astrophysicist with 7+ years turning massive, noisy datasets into reliable
-                    results, from 100,000-source sky surveys to JWST spectroscopy. Today I build
-                    <strong>machine-learning and LLM systems</strong> end to end: data pipelines, models,
-                    evaluation, and automated deployment.</p>
-                <div class="hero-side">
-                    <div class="id-card">
-                        <img src="ProfilePic.jpg" alt="Nischal Acharya">
-                        <div>
-                            <div class="who">Nischal Acharya, PhD</div>
-                        </div>
-                    </div>
-                    <div class="hero-cta">
-                        <a href="#work" class="btn btn-primary magnetic">View my work →</a>
-                        <a href="mailto:acharya.nischal3270@gmail.com?subject=Let%27s%20connect&body=Hola%20Nischal%2C%0A%0AI%20came%20across%20your%20work%20and%20I%27d%20love%20to%20connect.%20Could%20you%20share%20your%20CV%20and%20a%20good%20time%20to%20talk%3F%0A%0AThanks%21" class="btn btn-ghost magnetic">✉ Request my CV</a>
-                    </div>
-                </div>
-            </div>
-            <div class="stats-row reveal">
-                <div class="stat">
-                    <div class="num"><span data-count="7">0</span><span class="u">+</span></div>
-                    <div class="lab">Years with data</div>
-                </div>
-                <div class="stat">
-                    <div class="num"><span data-count="100">0</span><span class="u">k+</span></div>
-                    <div class="lab">Sources modelled</div>
-                </div>
-                <div class="stat">
-                    <div class="num"><span data-count="6">0</span></div>
-                    <div class="lab">Peer-reviewed papers</div>
-                    <div class="lab-sub">A&amp;A and ApJ, one as first author</div>
-                </div>
-                <div class="stat">
-                    <div class="num"><span data-count="4">0</span></div>
-                    <div class="lab">Languages spoken</div>
-                    <div class="lab-sub">Nepali, English, Spanish, German A1</div>
-                </div>
-            </div>
-        </header>
-
-        <!-- ABOUT -->
-        <section class="shell" id="about">
-            <div class="sec-head reveal">
-                <span class="sec-no">01</span>
-                <h2 class="sec-title">Wherever there's data,<br>I find the <em>signal</em>.</h2>
-                <span class="rule"></span>
-            </div>
-            <div class="about-grid">
-                <div class="about-text reveal">
-                    <p class="drop">I'm an astrophysicist based in Madrid and a former Marie Skłodowska-Curie
-                        Fellow. My research used large sky surveys and JWST spectroscopy to study active galactic
-                        nuclei: terabyte-scale data, statistical modelling, and reproducible Python pipelines
-                        running on high-performance computing clusters.</p>
-                    <p>Today I bring the same rigour to machine learning and AI engineering. I've built an
-                        autonomous AI agent that picks the news, then writes, designs, narrates and publishes a daily
-                        news page with no human in the loop; a retrieval-augmented Q&amp;A system with its own evaluation
-                        set; and ML emulators that predict the output of slow physical simulations.</p>
-                    <p>Whatever the data, whether it's satellite imagery, market ticks or 100,000 galaxies, I care
-                        about the same things: reproducibility, honest evaluation, and results that people can
-                        act on.</p>
-                    <p>Native Nepali speaker, fluent in English and Spanish, A1 German, and currently building
-                        Italian and Portuguese on Duolingo. Picking up new languages is a habit I enjoy.</p>
-                </div>
-                <aside class="skills-stack reveal">
-                    <div class="skill-group">
-                        <h4>AI &amp; LLMs</h4>
-                        <div class="chips">
-                            <span class="chip">LLM APIs</span><span class="chip">RAG</span><span
-                                class="chip">LangChain</span><span class="chip">Vector Databases</span><span
-                                class="chip">Prompt Engineering</span><span class="chip">Structured Outputs</span><span
-                                class="chip">AI Agents</span><span class="chip">Image, Voice &amp; Video
-                                Generation</span><span class="chip">Speech-to-Text</span>
-                        </div>
-                    </div>
-                    <div class="skill-group">
-                        <h4>Machine Learning &amp; Statistics</h4>
-                        <div class="chips">
-                            <span class="chip">scikit-learn</span><span class="chip">XGBoost</span><span
-                                class="chip">PyTorch</span><span class="chip">Keras</span><span
-                                class="chip">Random Forest</span><span class="chip">Forecasting / Time Series</span><span
-                                class="chip">Clustering</span><span class="chip">Statistical Modelling</span><span
-                                class="chip">A/B Testing</span>
-                        </div>
-                    </div>
-                    <div class="skill-group">
-                        <h4>Data Engineering &amp; Deployment</h4>
-                        <div class="chips">
-                            <span class="chip">Python</span><span class="chip">SQL</span><span
-                                class="chip">PostgreSQL</span><span class="chip">pandas</span><span
-                                class="chip">NumPy</span><span class="chip">ETL Pipelines</span><span
-                                class="chip">REST APIs</span><span class="chip">Docker</span><span
-                                class="chip">Git</span><span class="chip">GitHub Actions (CI/CD)</span><span
-                                class="chip">HPC / SLURM</span><span class="chip">R</span><span
-                                class="chip">Bash</span>
-                        </div>
-                    </div>
-                    <div class="skill-group">
-                        <h4>Visualisation</h4>
-                        <div class="chips">
-                            <span class="chip">Plotly</span><span class="chip">Streamlit</span><span
-                                class="chip">Matplotlib</span><span class="chip">Power BI</span><span
-                                class="chip">Tableau</span>
-                        </div>
-                    </div>
-                    <div class="skill-group">
-                        <h4>Languages Spoken</h4>
-                        <div class="chips">
-                            <span class="chip">Nepali (native)</span><span class="chip">English (fluent)</span><span
-                                class="chip">Spanish (fluent)</span><span class="chip">German (A1)</span>
-                        </div>
-                    </div>
-                </aside>
-            </div>
-        </section>
-
-        <!-- EXPERIENCE -->
-        <section class="shell" id="experience">
-            <div class="sec-head reveal">
-                <span class="sec-no">02</span>
-                <h2 class="sec-title">Where I've <em>worked</em>.</h2>
-                <span class="rule"></span>
-            </div>
-            <div class="xp-list">
-                <div class="xp reveal">
-                    <div class="when">Apr 2025 - Jul 2026</div>
-                    <div>
-                        <div class="role">Postdoctoral Researcher</div>
-                        <div class="org">CEFCA, Teruel</div>
-                        <ul>
-                            <li>Searched for low-luminosity active galactic nuclei in the J-PAS survey, working with
-                                multi-wavelength data on 100,000+ sources.</li>
-                            <li>Built reproducible Python pipelines for ingestion, cleaning, and statistical modelling
-                                of survey photometry.</li>
-                            <li>Measured emission-line fluxes from JWST observations and used their ratios to separate
-                                weakly accreting nuclei from Seyfert and star-forming populations.</li>
-                            <li>Presented results to specialist and non-specialist audiences at international
-                                meetings.</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="xp reveal">
-                    <div class="when">Jun 2025 - Nov 2025</div>
-                    <div>
-                        <div class="role">Quantitative Developer &amp; Researcher</div>
-                        <div class="org">QuantumScaleMunich GmbH · Freelance, remote</div>
-                        <ul>
-                            <li>Designed and back-tested trading strategies on crypto and equities, evaluating win
-                                rate, profit factor, and drawdown across thousands of trades.</li>
-                            <li>Built the supporting Python stack: data-feed handlers, a strategy engine, and
-                                equity-curve and Sharpe analytics.</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="xp reveal">
-                    <div class="when">Sep 2020 - Feb 2025</div>
-                    <div>
-                        <div class="role">PhD Researcher, Astrophysics (Marie Skłodowska-Curie Fellow)</div>
-                        <div class="org">Donostia International Physics Center (DIPC), San Sebastián</div>
-                        <ul>
-                            <li>Doctoral thesis connecting AGN to the properties of their host galaxies with the
-                                miniJPAS survey, funded by the EU Horizon 2020 MSCA programme.</li>
-                            <li>Designed a probabilistic selection pipeline that filtered 64,000+ sources into a
-                                high-purity sample of faint X-ray AGN, published as first author in
-                                <em>Astronomy &amp; Astrophysics</em>.</li>
-                            <li>Image processing, model fitting, and MCMC sampling on survey-scale data; talks at
-                                conferences and institutes across Europe.</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="xp reveal">
-                    <div class="when">Nov 2023 - Jan 2024</div>
-                    <div>
-                        <div class="role">Research Data Analyst (Secondment)</div>
-                        <div class="org">Ludwig-Maximilians-Universität München</div>
-                        <ul>
-                            <li>Built Python pipelines to extract, transform, and statistically characterise
-                                structural properties from the Magneticum cosmological simulations, with results used
-                                by a 10+ person research group.</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="xp reveal">
-                    <div class="when">Jul - Sep 2022</div>
-                    <div>
-                        <div class="role">Data Scientist (Secondment)</div>
-                        <div class="org">OmegaLambdaTec GmbH, Garching</div>
-                        <ul>
-                            <li>Trained in machine-learning classification of crop and land-cover types from
-                                European Sentinel satellite imagery.</li>
-                            <li>Processed the multi-band rasters in Python (rasterio, pandas) and characterised the
-                                classified regions statistically.</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="xp reveal">
-                    <div class="when">Apr - Jun 2022</div>
-                    <div>
-                        <div class="role">Visiting Researcher</div>
-                        <div class="org">Max Planck Institute for Extraterrestrial Physics, Garching</div>
-                        <ul>
-                            <li>Multi-wavelength counterpart identification and classification of X-ray-selected
-                                galaxies in the high-energy group.</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- WORK / PROJECTS -->
-        <section class="shell" id="work">
-            <div class="sec-head reveal">
-                <span class="sec-no">03</span>
-                <h2 class="sec-title">Things I've <em>built</em>.</h2>
-                <span class="rule"></span>
-            </div>
-            <div class="proj-grid stagger">
-                <article class="proj feature">
-                    <div class="spotlight"></div>
-                    <div class="pj-top"><span class="pj-icon">🤖</span><span class="pj-badge"><span
-                                class="live"></span> Live</span></div>
-                    <h3>CryptoAssetsDaily: Autonomous AI News Agent</h3>
-                    <p>An AI agent that runs an Instagram news page with no human in the loop. Every four hours it
-                        ranks the latest crypto stories, writes a 4-slide carousel with an LLM, generates the artwork,
-                        and publishes it. Three times a day it also turns a story into a narrated Reel with
-                        synthesised voice, word-synced captions and music. It runs on scheduled GitHub Actions,
-                        entirely on free tiers, and tracks each Reel's voice and design variant for A/B analysis.</p>
-                    <div class="tags"><span class="tag">Python</span><span class="tag">Gemini</span><span
-                            class="tag">FLUX</span><span class="tag">Text-to-Speech</span><span
-                            class="tag">Whisper</span><span class="tag">ffmpeg</span><span class="tag">GitHub
-                            Actions</span><span class="tag">Instagram Graph API</span></div>
-                    <div class="pj-links">
-                        <a href="https://www.instagram.com/cryptoassetsdaily/" class="pj-link" target="_blank"
-                            rel="noopener">See it live →</a>
-                    </div>
-                </article>
-                <article class="proj">
-                    <div class="spotlight"></div>
-                    <div class="pj-top"><span class="pj-icon">📚</span></div>
-                    <h3>RAG Pipeline: Document Q&amp;A</h3>
-                    <p>Retrieval-augmented generation over PDFs and text: chunking, embeddings, vector search and
-                        answers with cited sources, plus a benchmark that measures retrieval recall and answer
-                        quality.</p>
-                    <div class="tags"><span class="tag">LangChain</span><span class="tag">ChromaDB</span><span
-                            class="tag">sentence-transformers</span><span class="tag">LLMs</span></div>
-                    <div class="pj-links">
-                        <a href="https://github.com/nischal-acharya27/rag-pipeline" class="pj-link" target="_blank"
-                            rel="noopener">Code →</a>
-                    </div>
-                </article>
-                <article class="proj">
-                    <div class="spotlight"></div>
-                    <div class="pj-top"><span class="pj-icon">🧪</span></div>
-                    <h3>AstroLineRatios: ML Simulation Emulator</h3>
-                    <p>Gradient-boosted models trained on Cloudy photoionisation grids that predict JWST
-                        emission-line ratios for any physical conditions, without rerunning the simulations
-                        (validation R² 0.93).</p>
-                    <div class="tags"><span class="tag">scikit-learn</span><span class="tag">Gradient
-                            Boosting</span><span class="tag">Python</span></div>
-                    <div class="pj-links">
-                        <a href="https://github.com/nischal-acharya27/AstroLineRatios" class="pj-link"
-                            target="_blank" rel="noopener">Code →</a>
-                    </div>
-                </article>
-                <article class="proj">
-                    <div class="spotlight"></div>
-                    <div class="pj-top"><span class="pj-icon">🔭</span></div>
-                    <h3>JWST IFU Pipeline</h3>
-                    <p>Turns James Webb Space Telescope NIRSpec and MIRI integral-field data cubes into
-                        science-ready emission-line maps and diagnostics.</p>
-                    <div class="tags"><span class="tag">Python</span><span class="tag">Astropy</span><span
-                            class="tag">Spectroscopy</span></div>
-                    <div class="pj-links">
-                        <a href="https://github.com/nischal-acharya27/jwst-ifu-pipeline" class="pj-link"
-                            target="_blank" rel="noopener">Code →</a>
-                    </div>
-                </article>
-                <article class="proj">
-                    <div class="spotlight"></div>
-                    <div class="pj-top"><span class="pj-icon">🧬</span></div>
-                    <h3>palfitology: Python Package</h3>
-                    <p>A tested Python package and CLI for PSF-aware isophote fitting across 12 J-PLUS bands, with
-                        per-object diagnostics, mosaics and GALFIT-ready outputs.</p>
-                    <div class="tags"><span class="tag">Python</span><span class="tag">Astropy</span><span
-                            class="tag">photutils</span><span class="tag">pytest</span></div>
-                    <div class="pj-links">
-                        <a href="https://nischal-acharya27.github.io/palfitology/architecture.html" class="pj-link"
-                            target="_blank" rel="noopener">Architecture →</a>
-                        <a href="https://github.com/nischal-acharya27/palfitology" class="pj-link" target="_blank"
-                            rel="noopener">Code →</a>
-                    </div>
-                </article>
-                <article class="proj">
-                    <div class="spotlight"></div>
-                    <div class="pj-top"><span class="pj-icon">🌌</span></div>
-                    <h3>Faint X-ray AGN in miniJPAS</h3>
-                    <p>A probabilistic selection pipeline that filtered 64,000+ survey sources into a high-purity
-                        sample of faint X-ray AGN. First-author paper in <em>Astronomy &amp; Astrophysics</em>.</p>
-                    <div class="tags"><span class="tag">Python</span><span class="tag">MCMC</span><span
-                            class="tag">SED Fitting</span></div>
-                    <div class="pj-links">
-                        <a href="https://doi.org/10.1051/0004-6361/202449287" class="pj-link" target="_blank"
-                            rel="noopener">Paper →</a>
-                    </div>
-                </article>
-                <article class="proj">
-                    <div class="spotlight"></div>
-                    <div class="pj-top"><span class="pj-icon">📈</span></div>
-                    <h3>Spikewatch: Real-Time Market Data Platform</h3>
-                    <p>A Python app for real-time monitoring of crypto markets: multi-exchange (Binance, Bitget)
-                        data ingestion, strategy back-testing with parameter sweeps, and Sharpe and drawdown
-                        reporting.</p>
-                    <div class="tags"><span class="tag">Python</span><span class="tag">Qt</span><span
-                            class="tag">WebSocket</span><span class="tag">REST</span></div>
-                    <div class="pj-links">
-                        <a href="https://nischal-acharya27.github.io/spikewatch" class="pj-link" target="_blank"
-                            rel="noopener noreferrer">Early access →</a>
-                    </div>
-                </article>
-                <article class="proj">
-                    <div class="spotlight"></div>
-                    <div class="pj-top"><span class="pj-icon">⚔️</span></div>
-                    <h3>sombra: Browser Action Game</h3>
-                    <p>A 2.5D hack-and-slash in the browser where every 3D model, sound and particle is generated in
-                        code, with no build step and no asset files.</p>
-                    <div class="tags"><span class="tag">JavaScript</span><span class="tag">three.js</span><span
-                            class="tag">WebGL</span></div>
-                    <div class="pj-links">
-                        <a href="https://nischal-acharya27.github.io/sombra/" class="pj-link" target="_blank"
-                            rel="noopener">Play →</a>
-                        <a href="https://github.com/nischal-acharya27/sombra" class="pj-link" target="_blank"
-                            rel="noopener">Code →</a>
-                    </div>
-                </article>
-                <article class="proj">
-                    <div class="spotlight"></div>
-                    <div class="pj-top"><span class="pj-icon img-icon"><img src="swipe_card.svg" alt="WortSwipe icon"></span></div>
-                    <h3>WortSwipe: German Flashcard App</h3>
-                    <p>A swipe-based Android app for learning German vocabulary, in development. Built end to end
-                        with Claude Code, from design and architecture to product decisions.</p>
-                    <div class="tags"><span class="tag">Kotlin</span><span class="tag">Android</span><span
-                            class="tag">AI-assisted development</span></div>
-                </article>
-                <article class="proj">
-                    <div class="spotlight"></div>
-                    <div class="pj-top"><span class="pj-icon">🧩</span></div>
-                    <h3>CIGALE: Open-Source Module</h3>
-                    <p>Co-authored a paper introducing a reusable module for probabilistic SED modelling in the
-                        open-source CIGALE code.</p>
-                    <div class="tags"><span class="tag">Open Source</span><span class="tag">Python</span><span
-                            class="tag">Packaging</span></div>
-                </article>
-            </div>
-        </section>
-
-        <!-- RESEARCH / PUBLICATIONS -->
-        <section class="shell" id="research">
-            <div class="sec-head reveal">
-                <span class="sec-no">04</span>
-                <h2 class="sec-title">Peer-reviewed <em>research</em>.</h2>
-                <span class="rule"></span>
-            </div>
-            <div class="pub-list reveal">
-                <a class="pub" href="https://doi.org/10.1051/0004-6361/202449287" target="_blank" rel="noopener">
-                    <span class="venue">A&amp;A</span>
-                    <span>
-                        <span class="ptitle">The miniJPAS Survey: The radial distribution of star formation rates in
-                            faint X-ray active galactic nuclei</span>
-                        <span class="pmeta">First author · Astronomy &amp; Astrophysics · 2024</span>
-                    </span>
-                    <span class="arrow">↗</span>
-                </a>
-                <a class="pub" href="https://doi.org/10.3847/1538-4357/ae4bdd" target="_blank" rel="noopener">
-                    <span class="venue">ApJ</span>
-                    <span>
-                        <span class="ptitle">ReveaLLAGN 1: JWST emission-line spectra reveal low-luminosity AGN with
-                            ultraviolet-deficient SEDs and warm molecular gas</span>
-                        <span class="pmeta">Co-author · The Astrophysical Journal · 2026</span>
-                    </span>
-                    <span class="arrow">↗</span>
-                </a>
-                <a class="pub" href="https://doi.org/10.3847/1538-4357/ae2798" target="_blank" rel="noopener">
-                    <span class="venue">ApJ</span>
-                    <span>
-                        <span class="ptitle">Galaxy and Mass Assembly (GAMA): The properties of quasar host galaxies,
-                            star formation histories and stellar populations</span>
-                        <span class="pmeta">Co-author · The Astrophysical Journal · 2026</span>
-                    </span>
-                    <span class="arrow">↗</span>
-                </a>
-                <a class="pub" href="https://arxiv.org/abs/2302.01358" target="_blank" rel="noopener">
-                    <span class="venue">A&amp;A</span>
-                    <span>
-                        <span class="ptitle">The miniJPAS survey: AGN and host galaxy co-evolution of X-ray selected
-                            sources</span>
-                        <span class="pmeta">Co-author · Astronomy &amp; Astrophysics · 2023</span>
-                    </span>
-                    <span class="arrow">↗</span>
-                </a>
-                <a class="pub" href="https://orcid.org/0000-0001-9738-3594" target="_blank" rel="noopener">
-                    <span class="venue">ORCID</span>
-                    <span>
-                        <span class="ptitle">Full publication record, including GAMA quasar-environment papers in
-                            ApJ</span>
-                        <span class="pmeta">Complete list on ORCID</span>
-                    </span>
-                    <span class="arrow">↗</span>
-                </a>
-            </div>
-        </section>
-
-        <!-- EDUCATION -->
-        <section class="shell" id="education">
-            <div class="sec-head reveal">
-                <span class="sec-no">05</span>
-                <h2 class="sec-title">Trained to think <em>rigorously</em>.</h2>
-                <span class="rule"></span>
-            </div>
-            <div class="edu-grid stagger">
-                <div class="edu">
-                    <div class="yr">2020 - 2025</div>
-                    <div class="deg serif">PhD, Astronomy &amp; Astrophysics</div>
-                    <div class="place">University of the Basque Country (EHU), research at DIPC, San Sebastián</div>
-                    <div class="note">Marie Skłodowska-Curie Fellow. Thesis connecting AGN to the properties of
-                        their host galaxies: large-scale survey data, statistical modelling, reproducible Python
-                        pipelines. Published in A&amp;A and ApJ.</div>
-                </div>
-                <div class="edu">
-                    <div class="yr">2017 - 2020</div>
-                    <div class="deg serif">MSc, Astronomy &amp; Space Physics</div>
-                    <div class="place">University of Turku, Finland</div>
-                    <div class="note">Thesis: statistical analysis of 200,000+ galaxies: feature engineering,
-                        hypothesis testing, MCMC.</div>
-                </div>
-                <div class="edu">
-                    <div class="yr">2011 - 2015</div>
-                    <div class="deg serif">BSc, Physics</div>
-                    <div class="place">St. Xavier's College, Kathmandu</div>
-                    <div class="note">Key coursework: Statistics I &amp; II, Integral Calculus &amp; Differential
-                        Equations, Real Analysis, Advanced Algebra &amp; Matrices, Quantum &amp; Mathematical Physics,
-                        Classical Mechanics, Electronics, and Research Methodology.</div>
-                </div>
-            </div>
-        </section>
-
-        <!-- CONTACT -->
-        <section class="shell" id="contact">
-            <div class="contact-card reveal">
-                <h2>Let's build something<br>with your <em class="accent">data</em>.</h2>
-                <p>The fastest way to reach me is email. I reply quickly.</p>
-                <div class="socials">
-                    <a class="social" href="mailto:acharya.nischal3270@gmail.com">✉ Email</a>
-                    <a class="social" href="https://www.linkedin.com/in/nischal-acharya27/" target="_blank"
-                        rel="noopener">LinkedIn</a>
-                    <a class="social" href="https://github.com/nischal-acharya27" target="_blank"
-                        rel="noopener">GitHub</a>
-                    <a class="social" href="https://www.instagram.com/nischalsrandomthoughts/" target="_blank"
-                        rel="noopener">Instagram</a>
-                    <a class="social" href="https://orcid.org/0000-0001-9738-3594" target="_blank"
-                        rel="noopener">ORCID</a>
-                    <a class="social" href="mailto:acharya.nischal3270@gmail.com?subject=Let%27s%20connect&body=Hola%20Nischal%2C%0A%0AI%20came%20across%20your%20work%20and%20I%27d%20love%20to%20connect.%20Could%20you%20share%20your%20CV%20and%20a%20good%20time%20to%20talk%3F%0A%0AThanks%21">✉ Request CV</a>
-                </div>
-            </div>
-        </section>
-
-        <footer>
-            <p>© 2026 Nischal Acharya, PhD · Madrid, Spain</p>
-        </footer>
+<main id="main" class="wrap">
+  <section class="hero" id="top" aria-labelledby="name">
+    <div class="intro">
+    <h1 id="name">Nischal Acharya</h1>
+    <p class="role">Data science, astrophysics and applied AI</p>
+    <p class="lede">I find weak signals in very large, noisy data. I have cross-matched 30 million sky sources, measured faint emission lines in James Webb Space Telescope spectra, and built LLM systems that run without a human in the loop.</p>
+    <p class="now"><strong>Now:</strong> postdoctoral researcher at the Centro de Astrobiología (CSIC-INTA) on ESA’s ESAC campus in Madrid, using JWST to study how active black holes push gas around their galaxies.</p>
+    <div class="actions">
+      <a class="btn primary" href="mailto:acharya.nischal3270@gmail.com">Email me</a>
+      <a class="btn" href="mailto:acharya.nischal3270@gmail.com?subject=CV%20request&amp;body=Hola%20Nischal%2C%0A%0AI%20came%20across%20your%20site%20and%20would%20like%20to%20see%20your%20CV.%0A%0AThanks%21">Request my CV</a>
+      <a class="plain" href="https://www.linkedin.com/in/nischal-acharya27/" target="_blank" rel="noopener">LinkedIn</a><a class="plain" href="https://github.com/nischal-acharya27" target="_blank" rel="noopener">GitHub</a><a class="plain" href="https://orcid.org/0000-0001-9738-3594" target="_blank" rel="noopener">ORCID</a>
     </div>
+    </div>
+    <div class="portrait"><img src="ProfilePic.jpg" width="800" height="800" alt="Portrait of Nischal Acharya in front of a chalkboard"></div>
+  </section>
 
-    <script>
-        // Nav state on scroll
-        const nav = document.getElementById('nav');
-        addEventListener('scroll', () => nav.classList.toggle('scrolled', scrollY > 24), { passive: true });
+  <figure class="fig" aria-describedby="fig1-cap">
+    <div class="scroller"><svg class="spec" viewBox="0 0 1000 300" role="img" aria-labelledby="fig1-cap" preserveAspectRatio="xMidYMid meet">
+  <g class="axis"><line x1="46" x2="988" y1="262" y2="262"/><line x1="87.0" x2="87.0" y1="262" y2="267"/><text x="87.0" y="282" text-anchor="middle">6</text><line x1="168.9" x2="168.9" y1="262" y2="267"/><text x="168.9" y="282" text-anchor="middle">8</text><line x1="250.8" x2="250.8" y1="262" y2="267"/><text x="250.8" y="282" text-anchor="middle">10</text><line x1="332.7" x2="332.7" y1="262" y2="267"/><text x="332.7" y="282" text-anchor="middle">12</text><line x1="414.6" x2="414.6" y1="262" y2="267"/><text x="414.6" y="282" text-anchor="middle">14</text><line x1="496.5" x2="496.5" y1="262" y2="267"/><text x="496.5" y="282" text-anchor="middle">16</text><line x1="578.4" x2="578.4" y1="262" y2="267"/><text x="578.4" y="282" text-anchor="middle">18</text><line x1="660.3" x2="660.3" y1="262" y2="267"/><text x="660.3" y="282" text-anchor="middle">20</text><line x1="742.3" x2="742.3" y1="262" y2="267"/><text x="742.3" y="282" text-anchor="middle">22</text><line x1="824.2" x2="824.2" y1="262" y2="267"/><text x="824.2" y="282" text-anchor="middle">24</text><line x1="906.1" x2="906.1" y1="262" y2="267"/><text x="906.1" y="282" text-anchor="middle">26</text><line x1="988.0" x2="988.0" y1="262" y2="267"/><text x="988.0" y="282" text-anchor="middle">28</text>
+    <text class="axlab" x="517" y="297" text-anchor="middle">Rest wavelength (μm)</text>
+    <text class="axlab" transform="translate(13 148) rotate(-90)" text-anchor="middle">Flux density</text></g>
+  <path class="data" d="M45.4,225.7L46.6,225.7L46.6,226.6L47.9,226.6L47.9,221.0L49.1,221.0L49.1,223.4L50.3,223.4L50.3,217.8L51.6,217.8L51.6,220.6L52.8,220.6L52.8,224.2L54.1,224.2L54.1,220.3L55.3,220.3L55.3,222.0L56.5,222.0L56.5,224.4L57.8,224.4L57.8,219.7L59.0,219.7L59.0,224.5L60.3,224.5L60.3,216.6L61.5,216.6L61.5,219.6L62.8,219.6L62.8,223.6L64.0,223.6L64.0,223.0L65.2,223.0L65.2,219.7L66.5,219.7L66.5,226.7L67.7,226.7L67.7,222.6L69.0,222.6L69.0,226.6L70.2,226.6L70.2,221.7L71.4,221.7L71.4,222.2L72.7,222.2L72.7,217.8L73.9,217.8L73.9,222.7L75.2,222.7L75.2,222.1L76.4,222.1L76.4,217.8L77.6,217.8L77.6,224.2L78.9,224.2L78.9,218.1L80.1,218.1L80.1,222.8L81.4,222.8L81.4,225.2L82.6,225.2L82.6,219.2L83.9,219.2L83.9,219.8L85.1,219.8L85.1,223.1L86.3,223.1L86.3,216.5L87.6,216.5L87.6,216.1L88.8,216.1L88.8,222.1L90.1,222.1L90.1,220.1L91.3,220.1L91.3,216.3L92.5,216.3L92.5,214.1L93.8,214.1L93.8,214.0L95.0,214.0L95.0,209.5L96.3,209.5L96.3,212.8L97.5,212.8L97.5,214.6L98.7,214.6L98.7,217.6L100.0,217.6L100.0,218.6L101.2,218.6L101.2,222.8L102.5,222.8L102.5,223.2L103.7,223.2L103.7,221.9L105.0,221.9L105.0,221.6L106.2,221.6L106.2,217.3L107.4,217.3L107.4,219.2L108.7,219.2L108.7,222.9L109.9,222.9L109.9,223.7L111.2,223.7L111.2,216.0L112.4,216.0L112.4,218.8L113.6,218.8L113.6,217.4L114.9,217.4L114.9,223.6L116.1,223.6L116.1,220.2L117.4,220.2L117.4,217.2L118.6,217.2L118.6,215.0L119.8,215.0L119.8,220.8L121.1,220.8L121.1,218.3L122.3,218.3L122.3,215.2L123.6,215.2L123.6,204.0L124.8,204.0L124.8,190.0L126.1,190.0L126.1,174.3L127.3,174.3L127.3,175.4L128.5,175.4L128.5,184.4L129.8,184.4L129.8,204.7L131.0,204.7L131.0,215.4L132.3,215.4L132.3,219.9L133.5,219.9L133.5,215.7L134.7,215.7L134.7,221.9L136.0,221.9L136.0,218.7L137.2,218.7L137.2,213.1L138.5,213.1L138.5,207.7L139.7,207.7L139.7,218.1L140.9,218.1L140.9,212.5L142.2,212.5L142.2,208.7L143.4,208.7L143.4,207.2L144.7,207.2L144.7,199.8L145.9,199.8L145.9,201.2L147.2,201.2L147.2,202.5L148.4,202.5L148.4,194.9L149.6,194.9L149.6,192.5L150.9,192.5L150.9,187.9L152.1,187.9L152.1,185.3L153.4,185.3L153.4,173.6L154.6,173.6L154.6,167.9L155.8,167.9L155.8,180.0L157.1,180.0L157.1,184.1L158.3,184.1L158.3,196.2L159.6,196.2L159.6,195.9L160.8,195.9L160.8,197.3L162.0,197.3L162.0,195.0L163.3,195.0L163.3,193.0L164.5,193.0L164.5,202.0L165.8,202.0L165.8,199.4L167.0,199.4L167.0,201.9L168.2,201.9L168.2,207.8L169.5,207.8L169.5,205.4L170.7,205.4L170.7,209.2L172.0,209.2L172.0,208.9L173.2,208.9L173.2,214.0L174.5,214.0L174.5,210.6L175.7,210.6L175.7,211.2L176.9,211.2L176.9,214.2L178.2,214.2L178.2,216.9L179.4,216.9L179.4,221.5L180.7,221.5L180.7,220.3L181.9,220.3L181.9,213.3L183.1,213.3L183.1,216.7L184.4,216.7L184.4,219.1L185.6,219.1L185.6,214.5L186.9,214.5L186.9,216.4L188.1,216.4L188.1,221.5L189.3,221.5L189.3,219.3L190.6,219.3L190.6,216.6L191.8,216.6L191.8,218.1L193.1,218.1L193.1,220.8L194.3,220.8L194.3,221.6L195.6,221.6L195.6,230.1L196.8,230.1L196.8,222.1L198.0,222.1L198.0,226.4L199.3,226.4L199.3,216.7L200.5,216.7L200.5,216.9L201.8,216.9L201.8,221.3L203.0,221.3L203.0,221.0L204.2,221.0L204.2,221.6L205.5,221.6L205.5,214.2L206.7,214.2L206.7,206.2L208.0,206.2L208.0,199.5L209.2,199.5L209.2,194.1L210.4,194.1L210.4,202.1L211.7,202.1L211.7,211.6L212.9,211.6L212.9,215.4L214.2,215.4L214.2,221.6L215.4,221.6L215.4,222.8L216.7,222.8L216.7,215.4L217.9,215.4L217.9,225.3L219.1,225.3L219.1,226.3L220.4,226.3L220.4,224.9L221.6,224.9L221.6,220.3L222.9,220.3L222.9,226.8L224.1,226.8L224.1,221.8L225.3,221.8L225.3,215.6L226.6,215.6L226.6,222.1L227.8,222.1L227.8,219.2L229.1,219.2L229.1,228.9L230.3,228.9L230.3,224.7L231.5,224.7L231.5,224.4L232.8,224.4L232.8,211.8L234.0,211.8L234.0,202.4L235.3,202.4L235.3,184.8L236.5,184.8L236.5,182.2L237.8,182.2L237.8,188.4L239.0,188.4L239.0,210.4L240.2,210.4L240.2,216.5L241.5,216.5L241.5,213.4L242.7,213.4L242.7,227.0L244.0,227.0L244.0,223.6L245.2,223.6L245.2,222.0L246.4,222.0L246.4,225.7L247.7,225.7L247.7,224.3L248.9,224.3L248.9,221.6L250.2,221.6L250.2,222.3L251.4,222.3L251.4,220.4L252.6,220.4L252.6,222.4L253.9,222.4L253.9,215.5L255.1,215.5L255.1,228.5L256.4,228.5L256.4,223.3L257.6,223.3L257.6,220.4L258.8,220.4L258.8,220.0L260.1,220.0L260.1,220.2L261.3,220.2L261.3,221.9L262.6,221.9L262.6,223.5L263.8,223.5L263.8,212.4L265.1,212.4L265.1,219.0L266.3,219.0L266.3,217.4L267.5,217.4L267.5,221.4L268.8,221.4L268.8,209.4L270.0,209.4L270.0,198.8L271.3,198.8L271.3,197.2L272.5,197.2L272.5,201.6L273.7,201.6L273.7,210.4L275.0,210.4L275.0,206.4L276.2,206.4L276.2,206.9L277.5,206.9L277.5,215.2L278.7,215.2L278.7,210.3L279.9,210.3L279.9,206.5L281.2,206.5L281.2,211.2L282.4,211.2L282.4,207.3L283.7,207.3L283.7,218.9L284.9,218.9L284.9,217.6L286.2,217.6L286.2,210.0L287.4,210.0L287.4,207.0L288.6,207.0L288.6,210.9L289.9,210.9L289.9,206.7L291.1,206.7L291.1,207.1L292.4,207.1L292.4,205.2L293.6,205.2L293.6,207.6L294.8,207.6L294.8,203.1L296.1,203.1L296.1,203.1L297.3,203.1L297.3,202.9L298.6,202.9L298.6,199.4L299.8,199.4L299.8,194.9L301.0,194.9L301.0,185.7L302.3,185.7L302.3,187.8L303.5,187.8L303.5,187.7L304.8,187.7L304.8,198.2L306.0,198.2L306.0,187.0L307.3,187.0L307.3,190.3L308.5,190.3L308.5,199.0L309.7,199.0L309.7,193.5L311.0,193.5L311.0,205.0L312.2,205.0L312.2,204.5L313.5,204.5L313.5,205.8L314.7,205.8L314.7,206.0L315.9,206.0L315.9,211.1L317.2,211.1L317.2,205.8L318.4,205.8L318.4,207.9L319.7,207.9L319.7,208.8L320.9,208.8L320.9,202.0L322.1,202.0L322.1,204.1L323.4,204.1L323.4,202.1L324.6,202.1L324.6,212.5L325.9,212.5L325.9,206.4L327.1,206.4L327.1,203.9L328.4,203.9L328.4,204.1L329.6,204.1L329.6,204.2L330.8,204.2L330.8,202.4L332.1,202.4L332.1,208.6L333.3,208.6L333.3,197.9L334.6,197.9L334.6,201.6L335.8,201.6L335.8,208.1L337.0,208.1L337.0,201.8L338.3,201.8L338.3,203.2L339.5,203.2L339.5,201.0L340.8,201.0L340.8,198.6L342.0,198.6L342.0,201.0L343.2,201.0L343.2,199.4L344.5,199.4L344.5,199.9L345.7,199.9L345.7,207.0L347.0,207.0L347.0,205.9L348.2,205.9L348.2,198.7L349.5,198.7L349.5,196.4L350.7,196.4L350.7,205.9L351.9,205.9L351.9,200.0L353.2,200.0L353.2,196.8L354.4,196.8L354.4,201.1L355.7,201.1L355.7,203.8L356.9,203.8L356.9,202.2L358.1,202.2L358.1,197.1L359.4,197.1L359.4,194.3L360.6,194.3L360.6,183.8L361.9,183.8L361.9,167.0L363.1,167.0L363.1,118.2L364.3,118.2L364.3,63.9L365.6,63.9L365.6,46.9L366.8,46.9L366.8,76.0L368.1,76.0L368.1,135.4L369.3,135.4L369.3,173.4L370.5,173.4L370.5,201.9L371.8,201.9L371.8,192.7L373.0,192.7L373.0,202.4L374.3,202.4L374.3,194.8L375.5,194.8L375.5,194.4L376.8,194.4L376.8,198.5L378.0,198.5L378.0,200.0L379.2,200.0L379.2,194.3L380.5,194.3L380.5,196.8L381.7,196.8L381.7,196.2L383.0,196.2L383.0,193.6L384.2,193.6L384.2,192.7L385.4,192.7L385.4,195.8L386.7,195.8L386.7,203.4L387.9,203.4L387.9,194.8L389.2,194.8L389.2,194.2L390.4,194.2L390.4,191.4L391.6,191.4L391.6,199.7L392.9,199.7L392.9,201.1L394.1,201.1L394.1,192.1L395.4,192.1L395.4,196.2L396.6,196.2L396.6,194.2L397.9,194.2L397.9,189.4L399.1,189.4L399.1,199.8L400.3,199.8L400.3,199.5L401.6,199.5L401.6,195.2L402.8,195.2L402.8,191.0L404.1,191.0L404.1,197.6L405.3,197.6L405.3,194.4L406.5,194.4L406.5,195.0L407.8,195.0L407.8,196.5L409.0,196.5L409.0,197.0L410.3,197.0L410.3,196.4L411.5,196.4L411.5,202.8L412.7,202.8L412.7,188.5L414.0,188.5L414.0,193.3L415.2,193.3L415.2,192.1L416.5,192.1L416.5,197.9L417.7,197.9L417.7,190.4L419.0,190.4L419.0,190.3L420.2,190.3L420.2,194.9L421.4,194.9L421.4,197.1L422.7,197.1L422.7,193.1L423.9,193.1L423.9,184.1L425.2,184.1L425.2,171.9L426.4,171.9L426.4,156.3L427.6,156.3L427.6,157.3L428.9,157.3L428.9,167.4L430.1,167.4L430.1,184.2L431.4,184.2L431.4,191.0L432.6,191.0L432.6,194.9L433.8,194.9L433.8,190.4L435.1,190.4L435.1,191.0L436.3,191.0L436.3,196.3L437.6,196.3L437.6,185.6L438.8,185.6L438.8,189.2L440.1,189.2L440.1,180.3L441.3,180.3L441.3,193.1L442.5,193.1L442.5,190.2L443.8,190.2L443.8,191.8L445.0,191.8L445.0,193.1L446.3,193.1L446.3,191.6L447.5,191.6L447.5,189.5L448.7,189.5L448.7,192.2L450.0,192.2L450.0,198.6L451.2,198.6L451.2,190.1L452.5,190.1L452.5,187.6L453.7,187.6L453.7,183.5L454.9,183.5L454.9,185.4L456.2,185.4L456.2,190.2L457.4,190.2L457.4,191.0L458.7,191.0L458.7,189.1L459.9,189.1L459.9,187.1L461.2,187.1L461.2,190.2L462.4,190.2L462.4,188.9L463.6,188.9L463.6,195.1L464.9,195.1L464.9,189.9L466.1,189.9L466.1,177.2L467.4,177.2L467.4,183.2L468.6,183.2L468.6,190.6L469.8,190.6L469.8,192.0L471.1,192.0L471.1,185.0L472.3,185.0L472.3,190.0L473.6,190.0L473.6,172.2L474.8,172.2L474.8,148.3L476.0,148.3L476.0,114.8L477.3,114.8L477.3,90.1L478.5,90.1L478.5,90.5L479.8,90.5L479.8,132.0L481.0,132.0L481.0,164.6L482.2,164.6L482.2,171.6L483.5,171.6L483.5,188.5L484.7,188.5L484.7,188.9L486.0,188.9L486.0,183.1L487.2,183.1L487.2,194.7L488.5,194.7L488.5,189.5L489.7,189.5L489.7,185.4L490.9,185.4L490.9,183.4L492.2,183.4L492.2,187.8L493.4,187.8L493.4,179.4L494.7,179.4L494.7,188.1L495.9,188.1L495.9,188.4L497.1,188.4L497.1,191.1L498.4,191.1L498.4,184.7L499.6,184.7L499.6,184.0L500.9,184.0L500.9,185.4L502.1,185.4L502.1,185.4L503.3,185.4L503.3,184.3L504.6,184.3L504.6,183.5L505.8,183.5L505.8,188.7L507.1,188.7L507.1,178.3L508.3,178.3L508.3,186.7L509.6,186.7L509.6,182.5L510.8,182.5L510.8,188.1L512.0,188.1L512.0,182.8L513.3,182.8L513.3,186.2L514.5,186.2L514.5,180.3L515.8,180.3L515.8,178.0L517.0,178.0L517.0,187.9L518.2,187.9L518.2,182.4L519.5,182.4L519.5,180.5L520.7,180.5L520.7,187.1L522.0,187.1L522.0,184.9L523.2,184.9L523.2,187.6L524.4,187.6L524.4,188.4L525.7,188.4L525.7,178.2L526.9,178.2L526.9,184.0L528.2,184.0L528.2,186.5L529.4,186.5L529.4,176.8L530.7,176.8L530.7,185.3L531.9,185.3L531.9,183.6L533.1,183.6L533.1,177.6L534.4,177.6L534.4,165.5L535.6,165.5L535.6,165.5L536.9,165.5L536.9,142.7L538.1,142.7L538.1,123.2L539.3,123.2L539.3,138.2L540.6,138.2L540.6,154.2L541.8,154.2L541.8,173.9L543.1,173.9L543.1,177.4L544.3,177.4L544.3,177.8L545.5,177.8L545.5,182.4L546.8,182.4L546.8,180.9L548.0,180.9L548.0,186.2L549.3,186.2L549.3,187.0L550.5,187.0L550.5,184.7L551.8,184.7L551.8,175.8L553.0,175.8L553.0,180.0L554.2,180.0L554.2,185.9L555.5,185.9L555.5,173.6L556.7,173.6L556.7,176.2L558.0,176.2L558.0,180.2L559.2,180.2L559.2,177.2L560.4,177.2L560.4,175.1L561.7,175.1L561.7,176.0L562.9,176.0L562.9,177.4L564.2,177.4L564.2,174.5L565.4,174.5L565.4,183.6L566.6,183.6L566.6,178.3L567.9,178.3L567.9,176.6L569.1,176.6L569.1,186.8L570.4,186.8L570.4,172.5L571.6,172.5L571.6,172.9L572.8,172.9L572.8,173.0L574.1,173.0L574.1,175.6L575.3,175.6L575.3,179.0L576.6,179.0L576.6,178.6L577.8,178.6L577.8,171.2L579.1,171.2L579.1,181.3L580.3,181.3L580.3,173.1L581.5,173.1L581.5,174.7L582.8,174.7L582.8,175.0L584.0,175.0L584.0,176.0L585.3,176.0L585.3,178.8L586.5,178.8L586.5,169.6L587.7,169.6L587.7,169.9L589.0,169.9L589.0,175.6L590.2,175.6L590.2,181.1L591.5,181.1L591.5,174.5L592.7,174.5L592.7,174.0L593.9,174.0L593.9,175.2L595.2,175.2L595.2,166.3L596.4,166.3L596.4,171.1L597.7,171.1L597.7,167.0L598.9,167.0L598.9,175.3L600.2,175.3L600.2,167.6L601.4,167.6L601.4,172.1L602.6,172.1L602.6,172.1L603.9,172.1L603.9,150.9L605.1,150.9L605.1,137.0L606.4,137.0L606.4,139.4L607.6,139.4L607.6,128.9L608.8,128.9L608.8,139.0L610.1,139.0L610.1,152.8L611.3,152.8L611.3,165.2L612.6,165.2L612.6,175.6L613.8,175.6L613.8,173.9L615.0,173.9L615.0,181.7L616.3,181.7L616.3,164.8L617.5,164.8L617.5,170.5L618.8,170.5L618.8,169.5L620.0,169.5L620.0,179.2L621.3,179.2L621.3,174.7L622.5,174.7L622.5,174.6L623.7,174.6L623.7,169.5L625.0,169.5L625.0,172.2L626.2,172.2L626.2,170.7L627.5,170.7L627.5,167.7L628.7,167.7L628.7,169.3L629.9,169.3L629.9,167.3L631.2,167.3L631.2,166.4L632.4,166.4L632.4,162.8L633.7,162.8L633.7,167.5L634.9,167.5L634.9,165.7L636.1,165.7L636.1,172.1L637.4,172.1L637.4,169.8L638.6,169.8L638.6,166.9L639.9,166.9L639.9,166.1L641.1,166.1L641.1,163.3L642.4,163.3L642.4,171.0L643.6,171.0L643.6,166.2L644.8,166.2L644.8,164.3L646.1,164.3L646.1,169.4L647.3,169.4L647.3,156.5L648.6,156.5L648.6,166.2L649.8,166.2L649.8,170.5L651.0,170.5L651.0,168.6L652.3,168.6L652.3,158.5L653.5,158.5L653.5,170.0L654.8,170.0L654.8,162.6L656.0,162.6L656.0,168.9L657.2,168.9L657.2,162.2L658.5,162.2L658.5,160.1L659.7,160.1L659.7,168.6L661.0,168.6L661.0,160.8L662.2,160.8L662.2,166.2L663.5,166.2L663.5,157.8L664.7,157.8L664.7,165.2L665.9,165.2L665.9,162.3L667.2,162.3L667.2,168.8L668.4,168.8L668.4,163.7L669.7,163.7L669.7,155.2L670.9,155.2L670.9,160.0L672.1,160.0L672.1,159.4L673.4,159.4L673.4,177.6L674.6,177.6L674.6,162.8L675.9,162.8L675.9,164.3L677.1,164.3L677.1,170.7L678.3,170.7L678.3,159.1L679.6,159.1L679.6,161.1L680.8,161.1L680.8,167.4L682.1,167.4L682.1,171.6L683.3,171.6L683.3,160.0L684.5,160.0L684.5,173.7L685.8,173.7L685.8,159.4L687.0,159.4L687.0,166.9L688.3,166.9L688.3,158.6L689.5,158.6L689.5,162.1L690.8,162.1L690.8,164.8L692.0,164.8L692.0,161.3L693.2,161.3L693.2,156.8L694.5,156.8L694.5,164.5L695.7,164.5L695.7,165.0L697.0,165.0L697.0,149.9L698.2,149.9L698.2,160.4L699.4,160.4L699.4,149.9L700.7,149.9L700.7,167.6L701.9,167.6L701.9,164.7L703.2,164.7L703.2,154.6L704.4,154.6L704.4,161.2L705.6,161.2L705.6,155.2L706.9,155.2L706.9,154.3L708.1,154.3L708.1,158.1L709.4,158.1L709.4,161.6L710.6,161.6L710.6,157.3L711.9,157.3L711.9,157.0L713.1,157.0L713.1,166.0L714.3,166.0L714.3,155.2L715.6,155.2L715.6,155.8L716.8,155.8L716.8,159.4L718.1,159.4L718.1,163.6L719.3,163.6L719.3,157.3L720.5,157.3L720.5,157.1L721.8,157.1L721.8,157.9L723.0,157.9L723.0,153.3L724.3,153.3L724.3,156.3L725.5,156.3L725.5,154.4L726.7,154.4L726.7,152.9L728.0,152.9L728.0,152.2L729.2,152.2L729.2,144.9L730.5,144.9L730.5,152.5L731.7,152.5L731.7,146.9L733.0,146.9L733.0,156.7L734.2,156.7L734.2,153.6L735.4,153.6L735.4,159.6L736.7,159.6L736.7,146.3L737.9,146.3L737.9,149.2L739.2,149.2L739.2,155.8L740.4,155.8L740.4,156.6L741.6,156.6L741.6,161.2L742.9,161.2L742.9,159.2L744.1,159.2L744.1,164.0L745.4,164.0L745.4,160.2L746.6,160.2L746.6,162.7L747.8,162.7L747.8,158.9L749.1,158.9L749.1,149.2L750.3,149.2L750.3,159.4L751.6,159.4L751.6,152.0L752.8,152.0L752.8,149.0L754.1,149.0L754.1,145.9L755.3,145.9L755.3,160.9L756.5,160.9L756.5,155.4L757.8,155.4L757.8,153.7L759.0,153.7L759.0,157.2L760.3,157.2L760.3,137.6L761.5,137.6L761.5,150.5L762.7,150.5L762.7,154.3L764.0,154.3L764.0,153.2L765.2,153.2L765.2,155.3L766.5,155.3L766.5,153.6L767.7,153.6L767.7,150.9L768.9,150.9L768.9,147.8L770.2,147.8L770.2,153.2L771.4,153.2L771.4,152.9L772.7,152.9L772.7,152.7L773.9,152.7L773.9,153.2L775.2,153.2L775.2,142.3L776.4,142.3L776.4,146.5L777.6,146.5L777.6,144.6L778.9,144.6L778.9,148.7L780.1,148.7L780.1,145.8L781.4,145.8L781.4,145.8L782.6,145.8L782.6,144.5L783.8,144.5L783.8,152.9L785.1,152.9L785.1,144.9L786.3,144.9L786.3,154.0L787.6,154.0L787.6,148.5L788.8,148.5L788.8,145.7L790.0,145.7L790.0,144.3L791.3,144.3L791.3,155.5L792.5,155.5L792.5,137.6L793.8,137.6L793.8,144.7L795.0,144.7L795.0,151.9L796.2,151.9L796.2,156.5L797.5,156.5L797.5,154.5L798.7,154.5L798.7,142.4L800.0,142.4L800.0,153.0L801.2,153.0L801.2,143.6L802.5,143.6L802.5,152.8L803.7,152.8L803.7,148.6L804.9,148.6L804.9,148.7L806.2,148.7L806.2,146.8L807.4,146.8L807.4,149.5L808.7,149.5L808.7,145.7L809.9,145.7L809.9,141.4L811.1,141.4L811.1,143.4L812.4,143.4L812.4,143.9L813.6,143.9L813.6,140.1L814.9,140.1L814.9,144.1L816.1,144.1L816.1,146.5L817.3,146.5L817.3,141.2L818.6,141.2L818.6,132.8L819.8,132.8L819.8,137.1L821.1,137.1L821.1,152.1L822.3,152.1L822.3,144.5L823.6,144.5L823.6,149.7L824.8,149.7L824.8,145.9L826.0,145.9L826.0,142.3L827.3,142.3L827.3,144.4L828.5,144.4L828.5,149.4L829.8,149.4L829.8,147.1L831.0,147.1L831.0,145.2L832.2,145.2L832.2,138.8L833.5,138.8L833.5,142.8L834.7,142.8L834.7,129.8L836.0,129.8L836.0,121.5L837.2,121.5L837.2,122.5L838.4,122.5L838.4,119.9L839.7,119.9L839.7,130.0L840.9,130.0L840.9,139.6L842.2,139.6L842.2,144.3L843.4,144.3L843.4,132.2L844.7,132.2L844.7,140.7L845.9,140.7L845.9,134.8L847.1,134.8L847.1,135.9L848.4,135.9L848.4,140.6L849.6,140.6L849.6,136.1L850.9,136.1L850.9,132.3L852.1,132.3L852.1,146.3L853.3,146.3L853.3,143.6L854.6,143.6L854.6,135.3L855.8,135.3L855.8,142.3L857.1,142.3L857.1,147.8L858.3,147.8L858.3,135.7L859.5,135.7L859.5,133.6L860.8,133.6L860.8,136.7L862.0,136.7L862.0,141.3L863.3,141.3L863.3,130.5L864.5,130.5L864.5,139.9L865.8,139.9L865.8,136.9L867.0,136.9L867.0,151.9L868.2,151.9L868.2,141.8L869.5,141.8L869.5,136.1L870.7,136.1L870.7,135.9L872.0,135.9L872.0,130.9L873.2,130.9L873.2,129.9L874.4,129.9L874.4,131.1L875.7,131.1L875.7,136.2L876.9,136.2L876.9,136.0L878.2,136.0L878.2,141.9L879.4,141.9L879.4,126.7L880.6,126.7L880.6,133.9L881.9,133.9L881.9,131.1L883.1,131.1L883.1,130.7L884.4,130.7L884.4,142.1L885.6,142.1L885.6,133.1L886.8,133.1L886.8,146.0L888.1,146.0L888.1,138.1L889.3,138.1L889.3,129.2L890.6,129.2L890.6,146.2L891.8,146.2L891.8,121.3L893.1,121.3L893.1,131.8L894.3,131.8L894.3,133.5L895.5,133.5L895.5,123.4L896.8,123.4L896.8,116.7L898.0,116.7L898.0,110.0L899.3,110.0L899.3,81.6L900.5,81.6L900.5,79.0L901.7,79.0L901.7,71.8L903.0,71.8L903.0,95.3L904.2,95.3L904.2,113.3L905.5,113.3L905.5,134.5L906.7,134.5L906.7,134.2L907.9,134.2L907.9,133.4L909.2,133.4L909.2,131.4L910.4,131.4L910.4,137.8L911.7,137.8L911.7,135.3L912.9,135.3L912.9,131.2L914.2,131.2L914.2,133.2L915.4,133.2L915.4,130.6L916.6,130.6L916.6,126.6L917.9,126.6L917.9,135.0L919.1,135.0L919.1,138.3L920.4,138.3L920.4,131.8L921.6,131.8L921.6,117.8L922.8,117.8L922.8,129.3L924.1,129.3L924.1,125.8L925.3,125.8L925.3,129.4L926.6,129.4L926.6,129.1L927.8,129.1L927.8,134.0L929.0,134.0L929.0,129.1L930.3,129.1L930.3,135.9L931.5,135.9L931.5,126.8L932.8,126.8L932.8,128.7L934.0,128.7L934.0,123.1L935.3,123.1L935.3,119.4L936.5,119.4L936.5,121.2L937.7,121.2L937.7,120.9L939.0,120.9L939.0,131.1L940.2,131.1L940.2,117.2L941.5,117.2L941.5,128.4L942.7,128.4L942.7,129.3L943.9,129.3L943.9,124.5L945.2,124.5L945.2,125.6L946.4,125.6L946.4,121.7L947.7,121.7L947.7,126.2L948.9,126.2L948.9,124.5L950.1,124.5L950.1,122.5L951.4,122.5L951.4,128.7L952.6,128.7L952.6,116.7L953.9,116.7L953.9,118.9L955.1,118.9L955.1,129.1L956.4,129.1L956.4,123.9L957.6,123.9L957.6,134.6L958.8,134.6L958.8,120.3L960.1,120.3L960.1,121.3L961.3,121.3L961.3,116.5L962.6,116.5L962.6,126.0L963.8,126.0L963.8,132.8L965.0,132.8L965.0,127.2L966.3,127.2L966.3,128.4L967.5,128.4L967.5,133.7L968.8,133.7L968.8,114.2L970.0,114.2L970.0,118.0L971.2,118.0L971.2,130.1L972.5,130.1L972.5,123.1L973.7,123.1L973.7,117.3L975.0,117.3L975.0,115.9L976.2,115.9L976.2,118.4L977.5,118.4L977.5,130.0L978.7,130.0L978.7,125.6L979.9,125.6L979.9,121.4L981.2,121.4L981.2,120.8L982.4,120.8L982.4,138.4L983.7,138.4L983.7,112.3L984.9,112.3L984.9,116.9L986.1,116.9L986.1,120.3L987.4,120.3L987.4,121.9L988.6,121.9"/>
+  <path class="model" d="M46.0,222.9L47.2,222.9L48.5,222.9L49.7,222.9L51.0,222.9L52.2,222.8L53.4,222.8L54.7,222.8L55.9,222.7L57.2,222.7L58.4,222.7L59.7,222.6L60.9,222.6L62.1,222.5L63.4,222.5L64.6,222.4L65.9,222.4L67.1,222.3L68.3,222.3L69.6,222.2L70.8,222.2L72.1,222.1L73.3,222.1L74.5,222.0L75.8,222.0L77.0,221.9L78.3,221.9L79.5,221.8L80.8,221.8L82.0,221.7L83.2,221.6L84.5,221.6L85.7,221.5L87.0,221.3L88.2,220.9L89.4,219.9L90.7,218.3L91.9,216.0L93.2,213.4L94.4,211.6L95.6,211.4L96.9,212.8L98.1,215.1L99.4,217.4L100.6,219.1L101.8,220.0L103.1,220.4L104.3,220.5L105.6,220.5L106.8,220.4L108.1,220.3L109.3,220.3L110.5,220.2L111.8,220.1L113.0,220.1L114.3,220.0L115.5,219.9L116.7,219.8L118.0,219.8L119.2,219.7L120.5,219.4L121.7,218.4L122.9,214.6L124.2,204.9L125.4,189.2L126.7,175.6L127.9,175.3L129.2,188.4L130.4,203.7L131.6,213.0L132.9,216.2L134.1,216.5L135.4,216.0L136.6,215.2L137.8,214.2L139.1,213.0L140.3,211.7L141.6,210.3L142.8,208.6L144.0,206.9L145.3,205.1L146.5,203.2L147.8,201.3L149.0,199.1L150.3,195.8L151.5,190.2L152.7,182.2L154.0,175.5L155.2,174.7L156.5,180.2L157.7,187.1L158.9,191.8L160.2,194.2L161.4,195.7L162.7,197.2L163.9,198.7L165.1,200.4L166.4,202.2L167.6,204.0L168.9,205.8L170.1,207.5L171.4,209.1L172.6,210.5L173.8,211.9L175.1,213.0L176.3,214.0L177.6,214.8L178.8,215.6L180.0,216.2L181.3,216.7L182.5,217.1L183.8,217.4L185.0,217.7L186.2,218.0L187.5,218.2L188.7,218.4L190.0,218.5L191.2,218.7L192.5,218.9L193.7,219.1L194.9,219.2L196.2,219.4L197.4,219.6L198.7,219.7L199.9,219.9L201.1,220.1L202.4,220.2L203.6,220.1L204.9,219.0L206.1,215.3L207.3,208.6L208.6,201.9L209.8,200.6L211.1,206.1L212.3,213.7L213.5,219.1L214.8,221.4L216.0,222.2L217.3,222.4L218.5,222.6L219.8,222.7L221.0,222.9L222.2,223.0L223.5,223.1L224.7,223.2L226.0,223.3L227.2,223.3L228.4,223.4L229.7,223.4L230.9,223.0L232.2,221.2L233.4,215.4L234.6,203.7L235.9,189.9L237.1,183.9L238.4,191.1L239.6,204.9L240.9,215.8L242.1,220.8L243.3,222.2L244.6,222.4L245.8,222.2L247.1,222.0L248.3,221.7L249.5,221.5L250.8,221.2L252.0,220.9L253.3,220.6L254.5,220.3L255.7,220.0L257.0,219.7L258.2,219.3L259.5,219.0L260.7,218.6L262.0,218.2L263.2,217.8L264.4,217.4L265.7,216.8L266.9,215.6L268.2,212.6L269.4,207.1L270.6,201.0L271.9,198.5L273.1,201.6L274.4,207.1L275.6,211.2L276.8,212.8L278.1,213.0L279.3,212.7L280.6,212.4L281.8,212.0L283.1,211.6L284.3,211.3L285.5,210.9L286.8,210.6L288.0,210.2L289.3,209.8L290.5,209.4L291.7,208.9L293.0,208.3L294.2,207.3L295.5,205.9L296.7,204.0L297.9,201.4L299.2,198.4L300.4,195.2L301.7,192.3L302.9,190.3L304.2,189.5L305.4,190.1L306.6,191.8L307.9,194.3L309.1,197.1L310.4,199.6L311.6,201.5L312.8,202.9L314.1,203.7L315.3,204.1L316.6,204.3L317.8,204.2L319.0,204.1L320.3,204.0L321.5,203.9L322.8,203.7L324.0,203.5L325.2,203.4L326.5,203.2L327.7,203.1L329.0,202.9L330.2,202.8L331.5,202.7L332.7,202.5L333.9,202.4L335.2,202.3L336.4,202.1L337.7,202.0L338.9,201.9L340.1,201.7L341.4,201.6L342.6,201.5L343.9,201.3L345.1,201.2L346.3,201.1L347.6,201.0L348.8,200.8L350.1,200.7L351.3,200.6L352.6,200.4L353.8,200.3L355.0,200.2L356.3,200.1L357.5,199.9L358.8,199.5L360.0,197.7L361.2,189.8L362.5,165.8L363.7,119.3L365.0,67.2L366.2,48.3L367.4,79.6L368.7,133.5L369.9,173.9L371.2,192.0L372.4,197.2L373.7,198.2L374.9,198.2L376.1,198.1L377.4,197.9L378.6,197.8L379.9,197.7L381.1,197.6L382.3,197.4L383.6,197.3L384.8,197.2L386.1,197.0L387.3,196.9L388.5,196.8L389.8,196.7L391.0,196.5L392.3,196.4L393.5,196.3L394.8,196.1L396.0,196.0L397.2,195.9L398.5,195.8L399.7,195.6L401.0,195.5L402.2,195.4L403.4,195.2L404.7,195.1L405.9,195.0L407.2,194.8L408.4,194.7L409.6,194.6L410.9,194.5L412.1,194.3L413.4,194.2L414.6,194.1L415.8,193.9L417.1,193.8L418.3,193.7L419.6,193.5L420.8,193.3L422.1,192.6L423.3,189.9L424.5,182.8L425.8,170.5L427.0,158.9L428.3,157.2L429.5,166.8L430.7,179.4L432.0,187.7L433.2,191.0L434.5,191.8L435.7,191.8L436.9,191.7L438.2,191.5L439.4,191.4L440.7,191.3L441.9,191.1L443.2,191.0L444.4,190.9L445.6,190.7L446.9,190.6L448.1,190.5L449.4,190.3L450.6,190.2L451.8,190.1L453.1,189.9L454.3,189.8L455.6,189.6L456.8,189.5L458.0,189.4L459.3,189.2L460.5,189.1L461.8,189.0L463.0,188.8L464.3,188.7L465.5,188.6L466.7,188.4L468.0,188.3L469.2,188.1L470.5,187.9L471.7,187.3L472.9,184.5L474.2,174.3L475.4,150.1L476.7,114.6L477.9,89.1L479.1,95.4L480.4,127.6L481.6,160.2L482.9,178.4L484.1,184.7L485.4,186.1L486.6,186.2L487.8,186.1L489.1,185.9L490.3,185.8L491.6,185.6L492.8,185.5L494.0,185.4L495.3,185.2L496.5,185.1L497.8,184.9L499.0,184.8L500.2,184.7L501.5,184.5L502.7,184.4L504.0,184.2L505.2,184.1L506.5,183.9L507.7,183.8L508.9,183.7L510.2,183.5L511.4,183.4L512.7,183.2L513.9,183.1L515.1,182.9L516.4,182.8L517.6,182.7L518.9,182.5L520.1,182.4L521.3,182.2L522.6,182.1L523.8,181.9L525.1,181.8L526.3,181.7L527.5,181.5L528.8,181.4L530.0,181.2L531.3,181.0L532.5,180.5L533.8,178.5L535.0,171.9L536.2,157.3L537.5,137.7L538.7,126.0L540.0,132.3L541.2,150.8L542.4,167.5L543.7,176.0L544.9,178.7L546.2,179.2L547.4,179.2L548.6,179.0L549.9,178.9L551.1,178.7L552.4,178.6L553.6,178.5L554.9,178.3L556.1,178.2L557.3,178.0L558.6,177.9L559.8,177.7L561.1,177.6L562.3,177.4L563.5,177.3L564.8,177.1L566.0,177.0L567.3,176.8L568.5,176.7L569.7,176.5L571.0,176.4L572.2,176.2L573.5,176.1L574.7,175.9L576.0,175.8L577.2,175.6L578.4,175.5L579.7,175.3L580.9,175.2L582.2,175.0L583.4,174.9L584.6,174.7L585.9,174.6L587.1,174.4L588.4,174.3L589.6,174.1L590.8,174.0L592.1,173.8L593.3,173.7L594.6,173.5L595.8,173.4L597.1,173.2L598.3,173.1L599.5,172.9L600.8,172.6L602.0,171.7L603.3,168.2L604.5,159.2L605.7,144.6L607.0,131.8L608.2,131.2L609.5,143.2L610.7,157.8L611.9,166.8L613.2,170.2L614.4,170.9L615.7,170.9L616.9,170.8L618.2,170.7L619.4,170.5L620.6,170.3L621.9,170.2L623.1,170.0L624.4,169.9L625.6,169.7L626.8,169.6L628.1,169.4L629.3,169.3L630.6,169.1L631.8,169.0L633.0,168.8L634.3,168.7L635.5,168.5L636.8,168.3L638.0,168.2L639.2,168.0L640.5,167.9L641.7,167.7L643.0,167.6L644.2,167.4L645.5,167.3L646.7,167.1L647.9,166.9L649.2,166.8L650.4,166.6L651.7,166.5L652.9,166.3L654.1,166.2L655.4,166.0L656.6,165.9L657.9,165.7L659.1,165.5L660.3,165.4L661.6,165.2L662.8,165.1L664.1,164.9L665.3,164.8L666.6,164.6L667.8,164.4L669.0,164.3L670.3,164.1L671.5,164.0L672.8,163.8L674.0,163.6L675.2,163.5L676.5,163.3L677.7,163.2L679.0,163.0L680.2,162.9L681.4,162.7L682.7,162.5L683.9,162.4L685.2,162.2L686.4,162.1L687.7,161.9L688.9,161.7L690.1,161.6L691.4,161.4L692.6,161.3L693.9,161.1L695.1,160.9L696.3,160.8L697.6,160.6L698.8,160.5L700.1,160.3L701.3,160.1L702.5,160.0L703.8,159.8L705.0,159.7L706.3,159.5L707.5,159.3L708.8,159.2L710.0,159.0L711.2,158.9L712.5,158.7L713.7,158.5L715.0,158.4L716.2,158.2L717.4,158.0L718.7,157.9L719.9,157.7L721.2,157.6L722.4,157.4L723.6,157.2L724.9,157.1L726.1,156.9L727.4,156.7L728.6,156.6L729.8,156.4L731.1,156.3L732.3,156.1L733.6,155.9L734.8,155.8L736.1,155.6L737.3,155.4L738.5,155.3L739.8,155.1L741.0,154.9L742.3,154.8L743.5,154.6L744.7,154.5L746.0,154.3L747.2,154.1L748.5,154.0L749.7,153.8L750.9,153.6L752.2,153.5L753.4,153.3L754.7,153.1L755.9,153.0L757.2,152.8L758.4,152.6L759.6,152.5L760.9,152.3L762.1,152.1L763.4,152.0L764.6,151.8L765.8,151.6L767.1,151.5L768.3,151.3L769.6,151.2L770.8,151.0L772.0,150.8L773.3,150.7L774.5,150.5L775.8,150.3L777.0,150.2L778.3,150.0L779.5,149.8L780.7,149.7L782.0,149.5L783.2,149.3L784.5,149.1L785.7,149.0L786.9,148.8L788.2,148.6L789.4,148.5L790.7,148.3L791.9,148.1L793.1,148.0L794.4,147.8L795.6,147.6L796.9,147.5L798.1,147.3L799.4,147.1L800.6,147.0L801.8,146.8L803.1,146.6L804.3,146.5L805.6,146.3L806.8,146.1L808.0,145.9L809.3,145.8L810.5,145.6L811.8,145.4L813.0,145.3L814.2,145.1L815.5,144.9L816.7,144.8L818.0,144.6L819.2,144.4L820.5,144.3L821.7,144.1L822.9,143.9L824.2,143.7L825.4,143.6L826.7,143.4L827.9,143.2L829.1,143.0L830.4,142.8L831.6,142.1L832.9,139.8L834.1,134.2L835.3,125.1L836.6,117.4L837.8,117.3L839.1,124.7L840.3,133.4L841.5,138.7L842.8,140.6L844.0,140.9L845.3,140.8L846.5,140.7L847.8,140.5L849.0,140.3L850.2,140.1L851.5,140.0L852.7,139.8L854.0,139.6L855.2,139.4L856.4,139.3L857.7,139.1L858.9,138.9L860.2,138.8L861.4,138.6L862.6,138.4L863.9,138.2L865.1,138.1L866.4,137.9L867.6,137.7L868.9,137.5L870.1,137.4L871.3,137.2L872.6,137.0L873.8,136.8L875.1,136.7L876.3,136.5L877.5,136.3L878.8,136.1L880.0,136.0L881.3,135.8L882.5,135.6L883.7,135.4L885.0,135.3L886.2,135.1L887.5,134.9L888.7,134.7L890.0,134.6L891.2,134.4L892.4,134.2L893.7,134.0L894.9,133.5L896.2,131.8L897.4,125.6L898.6,110.7L899.9,88.1L901.1,71.0L902.4,73.7L903.6,93.6L904.8,114.6L906.1,126.6L907.3,130.9L908.6,131.7L909.8,131.7L911.1,131.6L912.3,131.4L913.5,131.2L914.8,131.0L916.0,130.9L917.3,130.7L918.5,130.5L919.7,130.3L921.0,130.2L922.2,130.0L923.5,129.8L924.7,129.6L925.9,129.4L927.2,129.3L928.4,129.1L929.7,128.9L930.9,128.7L932.2,128.6L933.4,128.4L934.6,128.2L935.9,128.0L937.1,127.8L938.4,127.7L939.6,127.5L940.8,127.3L942.1,127.1L943.3,126.9L944.6,126.8L945.8,126.6L947.0,126.4L948.3,126.2L949.5,126.0L950.8,125.9L952.0,125.7L953.2,125.5L954.5,125.3L955.7,125.1L957.0,125.0L958.2,124.8L959.5,124.6L960.7,124.4L961.9,124.2L963.2,124.1L964.4,123.9L965.7,123.7L966.9,123.5L968.1,123.3L969.4,123.2L970.6,123.0L971.9,122.8L973.1,122.6L974.3,122.4L975.6,122.3L976.8,122.1L978.1,121.9L979.3,121.7L980.6,121.5L981.8,121.3L983.0,121.2L984.3,121.0L985.5,120.8L986.8,120.6L988.0,120.4" pathLength="1"/>
+  <g class="labels"><g class="ln" data-l="6.985" data-n="[Ar II]"><line x1="127.3" x2="127.3" y1="163.4" y2="170.4"/><text x="127.3" y="159.4" text-anchor="middle">[Ar II]</text></g><g class="ln" data-l="7.652" data-n="[Ne VI]"><line x1="154.6" x2="154.6" y1="149.2" y2="171.2"/><text x="154.6" y="145.2" text-anchor="middle">[Ne VI]</text></g><g class="ln" data-l="8.991" data-n="[Ar III]"><line x1="209.5" x2="209.5" y1="190.2" y2="197.2"/><text x="209.5" y="186.2" text-anchor="middle">[Ar III]</text></g><g class="ln" data-l="9.665" data-n="H₂ S(3)"><line x1="237.1" x2="237.1" y1="158.9" y2="180.9"/><text x="237.1" y="154.9" text-anchor="middle">H₂ S(3)</text></g><g class="ln" data-l="10.511" data-n="[S IV]"><line x1="271.7" x2="271.7" y1="188.5" y2="195.5"/><text x="271.7" y="184.5" text-anchor="middle">[S IV]</text></g><g class="ln" data-l="12.814" data-n="[Ne II]"><line x1="366.0" x2="366.0" y1="37.8" y2="44.8"/><text x="366.0" y="33.8" text-anchor="middle">[Ne II]</text></g><g class="ln" data-l="14.322" data-n="[Ne V]"><line x1="427.8" x2="427.8" y1="131.3" y2="153.3"/><text x="427.8" y="127.3" text-anchor="middle">[Ne V]</text></g><g class="ln" data-l="15.555" data-n="[Ne III]"><line x1="478.3" x2="478.3" y1="77.3" y2="84.3"/><text x="478.3" y="73.3" text-anchor="middle">[Ne III]</text></g><g class="ln" data-l="17.035" data-n="H₂ S(1)"><line x1="538.9" x2="538.9" y1="100.7" y2="122.7"/><text x="538.9" y="96.7" text-anchor="middle">H₂ S(1)</text></g><g class="ln" data-l="18.713" data-n="[S III]"><line x1="607.6" x2="607.6" y1="119.6" y2="126.6"/><text x="607.6" y="115.6" text-anchor="middle">[S III]</text></g><g class="ln" data-l="24.318" data-n="[Ne V]"><line x1="837.2" x2="837.2" y1="91.2" y2="113.2"/><text x="837.2" y="87.2" text-anchor="middle">[Ne V]</text></g><g class="ln" data-l="25.89" data-n="[O IV]"><line x1="901.6" x2="901.6" y1="59.4" y2="66.4"/><text x="901.6" y="55.4" text-anchor="middle">[O IV]</text></g></g>
+  <g class="probe" aria-hidden="true"><line class="probe-line" y1="24" y2="262"/></g>
+</svg></div>
+    <figcaption><span id="fig1-cap"><b>Fig. 1.</b> A mock mid-infrared spectrum of a low-luminosity AGN: noisy data in grey, the fitted model in gold. Hover over or tap it to identify the emission lines.</span><span class="readout" aria-live="polite"></span></figcaption>
+  </figure>
 
-        // Reveal on scroll
-        const io = new IntersectionObserver((entries) => {
-            entries.forEach(e => {
-                if (e.isIntersecting) {
-                    e.target.classList.add('in');
-                    if (e.target.classList.contains('stats-row')) runCounters(e.target);
-                    io.unobserve(e.target);
-                }
-            });
-        }, { threshold: 0.14 });
-        document.querySelectorAll('.reveal, .stagger').forEach(el => io.observe(el));
+  <section class="sec" id="experience" aria-labelledby="h-xp">
+    <h2 id="h-xp">Experience</h2>
+    <ol class="xp-list">
+<li class="xp is-now">
+  <p class="when"><span>Oct 2026</span><span class="to">to now</span></p>
+  <div><h3>Postdoctoral researcher</h3><p class="org">Centro de Astrobiología (CSIC-INTA), ESA’s ESAC campus, Madrid</p><ul><li>Analyse James Webb Space Telescope NIRSpec and MIRI integral-field spectroscopy (3D data cubes) to measure outflows driven by active black holes, and the gas feeding them, in galaxies at cosmic noon (z ≈ 1–3), on a Spanish Ministry-funded project.</li><li>Organise and lead the research group’s monthly meetings: set the agenda and steer discussion between senior and junior researchers.</li></ul></div>
+</li>
+<li class="xp">
+  <p class="when"><span>Aug 2026</span><span class="to">to Sep 2026</span></p>
+  <div><h3>LLM evaluator, freelance</h3><p class="org">Innodata, remote</p><ul><li>Wrote original physics and maths problems for large language models to solve, then evaluated their answers for correctness and quality of reasoning.</li></ul></div>
+</li>
+<li class="xp">
+  <p class="when"><span>Apr 2025</span><span class="to">to Jul 2026</span></p>
+  <div><h3>Postdoctoral researcher</h3><p class="org">CEFCA, Teruel</p><ul><li>Cross-matched about 30 million sources from the J-PLUS optical and LOFAR-LoTSS radio surveys with reproducible Python pipelines, narrowing them to a 1,000-source test sample.</li><li>Measured emission lines in JWST/MIRI and Spitzer spectra and compared them with Cloudy photoionisation and MAPPINGS shock models. The results favour compact jets as the power source of low-luminosity AGN (first-author paper, under review in A&amp;A).</li><li>Presented results at international meetings, including the Italian AGN meeting in Brindisi (2026).</li></ul></div>
+</li>
+<li class="xp">
+  <p class="when"><span>Jun 2025</span><span class="to">to Nov 2025</span></p>
+  <div><h3>Quantitative developer and researcher, freelance</h3><p class="org">QuantumScaleMunich GmbH, remote</p><ul><li>Designed and back-tested three trading strategies (time-, volume- and spike-based) on crypto and equities, evaluating win rate, profit factor and drawdown across thousands of trades.</li><li>Built the Python stack behind them: real-time multi-exchange data feeds, strategy engine, risk management and Sharpe and equity-curve analytics.</li></ul></div>
+</li>
+<li class="xp">
+  <p class="when"><span>Sep 2020</span><span class="to">to Feb 2025</span></p>
+  <div><h3>PhD researcher, Marie Skłodowska-Curie Fellow</h3><p class="org">Donostia International Physics Center (DIPC), San Sebastián</p><ul><li>Doctoral thesis linking active galactic nuclei to the properties of their host galaxies with the miniJPAS survey, funded by the EU Horizon 2020 MSCA programme.</li><li>Designed a probabilistic selection pipeline that filtered 64,000+ sources into a high-purity sample of faint X-ray AGN, published as first author in Astronomy &amp; Astrophysics.</li><li>Image processing, model fitting and MCMC sampling on survey-scale data; talks at conferences and institutes across Europe.</li></ul></div>
+</li>
+<li class="xp">
+  <p class="when"><span>Nov 2023</span><span class="to">to Jan 2024</span></p>
+  <div><h3>Research data analyst, secondment</h3><p class="org">Ludwig-Maximilians-Universität München</p><ul><li>Built Python pipelines to extract, transform and statistically characterise structural properties from the Magneticum cosmological simulations, used by a 10+ person research group.</li></ul></div>
+</li>
+<li class="xp">
+  <p class="when"><span>Jul 2022</span><span class="to">to Sep 2022</span></p>
+  <div><h3>Data scientist, secondment</h3><p class="org">OmegaLambdaTec GmbH, Garching</p><ul><li>Machine-learning classification of crop and land-cover types from European Sentinel satellite imagery; processed the multi-band rasters in Python (rasterio, pandas) and characterised the classified regions statistically.</li></ul></div>
+</li>
+<li class="xp">
+  <p class="when"><span>Apr 2022</span><span class="to">to Jun 2022</span></p>
+  <div><h3>Visiting researcher</h3><p class="org">Max Planck Institute for Extraterrestrial Physics, Garching</p><ul><li>Multi-wavelength counterpart identification and classification of X-ray-selected galaxies in the high-energy group.</li></ul></div>
+</li>
+    </ol>
+  </section>
 
-        // Count-up stats
-        function runCounters(scope) {
-            scope.querySelectorAll('[data-count]').forEach(el => {
-                const target = +el.dataset.count;
-                const dur = 1100, t0 = performance.now();
-                const step = (t) => {
-                    const p = Math.min((t - t0) / dur, 1);
-                    const eased = 1 - Math.pow(1 - p, 3);
-                    el.textContent = Math.round(target * eased);
-                    if (p < 1) requestAnimationFrame(step);
-                };
-                requestAnimationFrame(step);
-            });
-        }
+  <section class="sec" id="work" aria-labelledby="h-pj">
+    <h2 id="h-pj">Projects<small>Things I have built, from production AI agents to research software.</small></h2>
+    <div>
+      <div class="filters" role="group" aria-label="Filter projects" hidden><button type="button" class="chip" data-cat="all" aria-pressed="true">All</button><button type="button" class="chip" data-cat="ai" aria-pressed="false">AI and LLMs</button><button type="button" class="chip" data-cat="ml" aria-pressed="false">Machine learning</button><button type="button" class="chip" data-cat="astro" aria-pressed="false">Astrophysics</button><button type="button" class="chip" data-cat="quant" aria-pressed="false">Trading</button><button type="button" class="chip" data-cat="fun" aria-pressed="false">For fun</button></div>
+      <p class="count" aria-live="polite" hidden></p>
+      <ul class="pj-list">
+<li class="pj is-feature" data-cats="ai">
+  <h3>CryptoAssetsDaily: an autonomous AI news agent</h3>
+  <p>Runs an Instagram news page with no human in the loop. Every four hours it ranks the latest crypto stories, writes a four-slide carousel with an LLM, generates the artwork and publishes it. Three times a day it turns a story into a narrated Reel with synthesised voice, word-synced captions and music, and it logs each Reel’s voice and design variant for A/B analysis. Everything runs on scheduled GitHub Actions, on free tiers.</p>
+  <p class="meta"><span class="stack">Python, Gemini, FLUX, text-to-speech, Whisper, ffmpeg, GitHub Actions, Instagram Graph API</span><span class="links"><a href="https://www.instagram.com/cryptoassetsdaily/" target="_blank" rel="noopener">See the page live</a></span></p>
+</li>
+<li class="pj" data-cats="ml astro">
+  <h3>AstroLineRatios: an ML emulator for slow simulations</h3>
+  <p>Gradient-boosted models trained on Cloudy photoionisation grids that predict JWST emission-line ratios for any physical conditions without rerunning the simulations (validation R² 0.93).</p>
+  <p class="meta"><span class="stack">Python, scikit-learn, gradient boosting</span><span class="links"><a href="https://github.com/nischal-acharya27/AstroLineRatios" target="_blank" rel="noopener">Code</a></span></p>
+</li>
+<li class="pj" data-cats="ai">
+  <h3>RAG pipeline for document Q&amp;A</h3>
+  <p>Retrieval-augmented generation over PDFs and text: chunking, embeddings, vector search and answers with cited sources, plus a benchmark that measures retrieval recall and answer quality.</p>
+  <p class="meta"><span class="stack">LangChain, ChromaDB, sentence-transformers, LLMs</span><span class="links"><a href="https://github.com/nischal-acharya27/rag-pipeline" target="_blank" rel="noopener">Code</a></span></p>
+</li>
+<li class="pj" data-cats="astro">
+  <h3>JWST IFU pipeline</h3>
+  <p>Turns James Webb Space Telescope NIRSpec and MIRI integral-field data cubes into science-ready emission-line maps and diagnostics.</p>
+  <p class="meta"><span class="stack">Python, Astropy, spectroscopy</span><span class="links"><a href="https://github.com/nischal-acharya27/jwst-ifu-pipeline" target="_blank" rel="noopener">Code</a></span></p>
+</li>
+<li class="pj" data-cats="astro">
+  <h3>palfitology</h3>
+  <p>A tested Python package and command-line tool for PSF-aware isophote fitting across 12 J-PLUS bands, with per-object diagnostics, mosaics and GALFIT-ready outputs.</p>
+  <p class="meta"><span class="stack">Python, Astropy, photutils, pytest</span><span class="links"><a href="https://nischal-acharya27.github.io/palfitology/architecture.html" target="_blank" rel="noopener">Architecture</a><a href="https://github.com/nischal-acharya27/palfitology" target="_blank" rel="noopener">Code</a></span></p>
+</li>
+<li class="pj" data-cats="quant">
+  <h3>Spikewatch</h3>
+  <p>A desktop app that watches Binance and Bitget futures for price spikes, paper-trades them with take-profit, stop-loss and trailing stops, and back-tests strategies with parameter sweeps and Sharpe and drawdown reports.</p>
+  <p class="meta"><span class="stack">Python, Qt, WebSocket, REST</span><span class="links"><a href="https://nischal-acharya27.github.io/spikewatch/" target="_blank" rel="noopener">Early access</a></span></p>
+</li>
+<li class="pj" data-cats="astro">
+  <h3>CIGALE module</h3>
+  <p>Co-authored a paper introducing a reusable module for probabilistic SED modelling in the open-source CIGALE code.</p>
+  <p class="meta"><span class="stack">Python, open source</span></p>
+</li>
+<li class="pj" data-cats="fun">
+  <h3>sombra</h3>
+  <p>A 2.5D hack-and-slash game in the browser where every 3D model, sound and particle is generated in code, with no build step and no asset files.</p>
+  <p class="meta"><span class="stack">JavaScript, three.js, WebGL</span><span class="links"><a href="https://nischal-acharya27.github.io/sombra/" target="_blank" rel="noopener">Play</a><a href="https://github.com/nischal-acharya27/sombra" target="_blank" rel="noopener">Code</a></span></p>
+</li>
+<li class="pj" data-cats="fun">
+  <h3>WortSwipe</h3>
+  <p>A swipe-based Android app for learning German vocabulary, in development, built end to end with Claude Code.</p>
+  <p class="meta"><span class="stack">Kotlin, Android</span></p>
+</li>
+      </ul>
+    </div>
+  </section>
 
-        // Cursor glow (desktop only)
-        const cursor = document.getElementById('cursor');
-        if (matchMedia('(pointer:fine)').matches) {
-            addEventListener('mousemove', (e) => {
-                cursor.style.opacity = '1';
-                cursor.style.left = e.clientX + 'px';
-                cursor.style.top = e.clientY + 'px';
-            });
-            addEventListener('mouseout', () => cursor.style.opacity = '0');
-        }
+  <section class="sec papers" id="papers" aria-labelledby="h-pp">
+    <h2 id="h-pp">Papers<small>Three first-author papers and six as co-author.</small></h2>
+    <div>
+      <h3>First author</h3>
+      <ol><li><p class="ptitle">Probing the ionising continuum in LLAGN with JWST/MIRI: Mid-IR nebular diagnostics favour photoionisation by compact jets</p><p class="pmeta">Acharya, N., Fernández-Ontiveros, J. A., et al. <span class="status">Under review in A&amp;A</span></p></li><li><p class="ptitle">Quenched Centers: The radial variation of star formation rates in Radio AGN</p><p class="pmeta">Acharya, N., Bonoli, S., Salvato, M., et al. <span class="status">In collaboration review</span></p></li><li><p class="ptitle"><a href="https://doi.org/10.1051/0004-6361/202449287" target="_blank" rel="noopener">The miniJPAS Survey: The radial distribution of star formation rates in faint X-ray active galactic nuclei</a></p><p class="pmeta">Acharya, N., Bonoli, S., Salvato, M., et al. 2024, A&amp;A, 687, A285</p></li></ol>
+      <h3>Selected co-authored</h3>
+      <ol><li><p class="ptitle"><a href="https://doi.org/10.3847/1538-4357/ae4bdd" target="_blank" rel="noopener">ReveaLLAGN 1: JWST emission-line spectra reveal low-luminosity AGN with ultraviolet-deficient SEDs and warm molecular gas</a></p><p class="pmeta">Goold, K., Seth, A., Molina, M., Ohlson, D., Acharya, N., et al. 2026, ApJ</p></li><li><p class="ptitle"><a href="https://doi.org/10.3847/1538-4357/ae2798" target="_blank" rel="noopener">Galaxy and Mass Assembly (GAMA): The properties of quasar host galaxies, star formation histories and stellar populations</a></p><p class="pmeta">Stone, M. B., de Propris, R., Wethers, C. F., Kotilainen, J., Acharya, N., et al. 2026, ApJ</p></li><li><p class="ptitle"><a href="https://arxiv.org/abs/2302.01358" target="_blank" rel="noopener">The miniJPAS survey: AGN and host galaxy co-evolution of X-ray selected sources</a></p><p class="pmeta">Lopez, I. E., Brusa, M., Bonoli, S., Shankar, F., Acharya, N., et al. 2023, A&amp;A</p></li></ol>
+      <p class="all"><a href="https://orcid.org/0000-0001-9738-3594" target="_blank" rel="noopener">Full publication list on ORCID</a></p>
+    </div>
+  </section>
 
-        // Project spotlight follow
-        document.querySelectorAll('.proj').forEach(card => {
-            card.addEventListener('mousemove', (e) => {
-                const r = card.getBoundingClientRect();
-                card.style.setProperty('--mx', (e.clientX - r.left) + 'px');
-                card.style.setProperty('--my', (e.clientY - r.top) + 'px');
-            });
-        });
+  <section class="sec" id="toolbox" aria-labelledby="h-tb">
+    <h2 id="h-tb">Toolbox</h2>
+    <dl class="tools"><div><dt>AI and LLMs</dt><dd>LLM APIs (Gemini), retrieval-augmented generation, LangChain, ChromaDB, agents, structured outputs, text-to-speech, Whisper, LLM evaluation</dd></div><div><dt>Machine learning and statistics</dt><dd>scikit-learn, XGBoost, PyTorch, Keras, gradient boosting, random forests, Bayesian inference, MCMC, time series, A/B testing</dd></div><div><dt>Data engineering</dt><dd>Python, SQL, PostgreSQL, pandas, NumPy, ETL pipelines, REST and WebSocket APIs, Docker, Git, GitHub Actions, HPC and SLURM, R, Bash</dd></div><div><dt>Astronomy</dt><dd>JWST NIRSpec and MIRI integral-field spectroscopy, Cloudy, MAPPINGS, CIGALE, Astropy, photutils</dd></div><div><dt>Visualisation</dt><dd>Plotly, Streamlit, Matplotlib, Power BI, Tableau</dd></div><div><dt>Languages</dt><dd>Nepali (native), English (fluent), Spanish (fluent), German (A1)</dd></div></dl>
+  </section>
 
-        // Magnetic buttons
-        if (matchMedia('(pointer:fine)').matches) {
-            document.querySelectorAll('.magnetic').forEach(btn => {
-                btn.addEventListener('mousemove', (e) => {
-                    const r = btn.getBoundingClientRect();
-                    const x = e.clientX - r.left - r.width / 2;
-                    const y = e.clientY - r.top - r.height / 2;
-                    btn.style.transform = `translate(${x * 0.25}px, ${y * 0.35}px)`;
-                });
-                btn.addEventListener('mouseleave', () => btn.style.transform = '');
-            });
-        }
-    </script>
+  <section class="sec" id="education" aria-labelledby="h-ed">
+    <h2 id="h-ed">Education</h2>
+    <ol class="edu"><li><p class="yr">2020–2025</p><div><h3>PhD, Astronomy and Astrophysics</h3><p class="place">University of the Basque Country (EHU), research at DIPC, San Sebastián</p><p>Marie Skłodowska-Curie Fellow. Thesis on how active galactic nuclei relate to the properties of their host galaxies.</p></div></li><li><p class="yr">2017–2020</p><div><h3>MSc, Astronomy and Space Physics</h3><p class="place">University of Turku, Finland</p><p>Thesis: statistical analysis of 200,000+ galaxies with feature engineering, hypothesis testing and MCMC.</p></div></li><li><p class="yr">2011–2015</p><div><h3>BSc, Physics</h3><p class="place">St. Xavier’s College, Kathmandu (Tribhuvan University)</p><div class="courses"><p><span class="k">Physics:</span> Classical Mechanics, Quantum Mechanics, Electricity and Magnetism, Thermodynamics and Statistical Physics, Optics, Modern Physics, Mathematical Physics, Electronics, Nuclear Physics, Solid State Physics, with general and electronics laboratories.</p><p><span class="k">Mathematics and statistics:</span> Linear Algebra and Matrices, Real Analysis, Integral Calculus and Differential Equations, Probability and Statistics I and II, Applied Statistics, Research Methodology and Design.</p></div></div></li></ol>
+  </section>
+
+  <section class="sec contact" id="contact" aria-labelledby="h-ct">
+    <h2 id="h-ct">Contact</h2>
+    <div>
+      <p>Email is the fastest way to reach me. I am open to data science and applied AI roles in Madrid or remote, and to research collaborations.</p>
+      <p class="mail"><a href="mailto:acharya.nischal3270@gmail.com">acharya.nischal3270@gmail.com</a><button class="copy" type="button" data-copy="acharya.nischal3270@gmail.com" hidden>Copy address</button></p>
+      <div class="actions">
+        <a class="btn" href="mailto:acharya.nischal3270@gmail.com?subject=CV%20request&amp;body=Hola%20Nischal%2C%0A%0AI%20came%20across%20your%20site%20and%20would%20like%20to%20see%20your%20CV.%0A%0AThanks%21">Request my CV</a>
+        <a class="plain" href="https://www.linkedin.com/in/nischal-acharya27/" target="_blank" rel="noopener">LinkedIn</a><a class="plain" href="https://github.com/nischal-acharya27" target="_blank" rel="noopener">GitHub</a><a class="plain" href="https://orcid.org/0000-0001-9738-3594" target="_blank" rel="noopener">ORCID</a>
+      </div>
+    </div>
+  </section>
+
+  <footer><span>© 2026 Nischal Acharya</span><span>Madrid, Spain. Updated December 2026.</span></footer>
+</main>
+
+<script>
+  document.documentElement.classList.add('js');
+  // theme toggle
+  (function () {
+    var b = document.querySelector('.theme'); b.hidden = false;
+    function sync() { var d = document.documentElement.dataset.theme === 'dark'; b.textContent = d ? 'Light' : 'Dark'; b.setAttribute('aria-pressed', String(d)); b.setAttribute('aria-label', d ? 'Switch to light theme' : 'Switch to dark theme'); }
+    sync();
+    b.addEventListener('click', function () {
+      var t = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+      document.documentElement.dataset.theme = t;
+      try { localStorage.setItem('theme', t); } catch (e) {}
+      sync();
+    });
+  })();
+
+  // spectrum probe
+  (function () {
+    var svg = document.querySelector('.spec'); if (!svg) return;
+    var probe = svg.querySelector('.probe'), pl = svg.querySelector('.probe-line');
+    var out = document.querySelector('.readout');
+    var lines = [].slice.call(svg.querySelectorAll('.ln'));
+    var L0 = 5.0, L1 = 28.0, X0 = 46, X1 = 988;
+    function move(clientX) {
+      var r = svg.getBoundingClientRect();
+      var x = (clientX - r.left) / r.width * 1000;
+      if (x < X0 || x > X1) return leave();
+      var lam = L0 + (x - X0) / (X1 - X0) * (L1 - L0);
+      pl.setAttribute('x1', x); pl.setAttribute('x2', x); probe.classList.add('on');
+      var best = null, bd = 0.45;
+      lines.forEach(function (g) { var d = Math.abs(+g.dataset.l - lam); g.classList.remove('on'); if (d < bd) { bd = d; best = g; } });
+      if (best) { best.classList.add('on'); out.textContent = best.dataset.n + ' at ' + (+best.dataset.l).toFixed(2) + ' μm'; }
+      else out.textContent = lam.toFixed(2) + ' μm';
+    }
+    function leave() { probe.classList.remove('on'); lines.forEach(function (g) { g.classList.remove('on'); }); out.textContent = ''; }
+    svg.addEventListener('pointermove', function (e) { move(e.clientX); });
+    svg.addEventListener('pointerdown', function (e) { move(e.clientX); });
+    svg.addEventListener('pointerleave', leave);
+  })();
+
+  // project filters
+  (function () {
+    var bar = document.querySelector('.filters'), count = document.querySelector('.count');
+    var items = [].slice.call(document.querySelectorAll('.pj'));
+    bar.hidden = false;
+    bar.addEventListener('click', function (e) {
+      var b = e.target.closest('.chip'); if (!b) return;
+      bar.querySelectorAll('.chip').forEach(function (c) { c.setAttribute('aria-pressed', String(c === b)); });
+      var k = b.dataset.cat, n = 0;
+      items.forEach(function (it) { var show = k === 'all' || it.dataset.cats.split(' ').indexOf(k) > -1; it.hidden = !show; if (show) n++; });
+      count.hidden = k === 'all';
+      count.textContent = 'Showing ' + n + ' of ' + items.length + ' projects';
+    });
+  })();
+
+  // copy email
+  (function () {
+    var b = document.querySelector('.copy'); if (!navigator.clipboard) return;
+    b.hidden = false;
+    b.addEventListener('click', function () {
+      navigator.clipboard.writeText(b.dataset.copy).then(function () {
+        b.textContent = 'Copied'; setTimeout(function () { b.textContent = 'Copy address'; }, 1800);
+      }, function () { b.textContent = 'Copy failed, select the address instead'; });
+    });
+  })();
+</script>
 </body>
-
 </html>
